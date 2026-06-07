@@ -1,0 +1,955 @@
+show_id,type,title,director,country,date_added,release_year,rating,duration,listed_in,description
+s1,Movie,Title 1,Jordan Peele,India,03/24/2010,2010,TV-PG,156 min,"Thrillers, Action & Adventure, Sports Movies",A great watch.
+s2,Movie,Title 2,Quentin Tarantino,Spain,04/08/2010,2010,TV-14,141 min,Comedy,A great watch.
+s3,TV Show,Title 3,Ava DuVernay,United Kingdom,03/23/2010,2007,TV-MA,3 Season(s),"Thrillers, Sci-Fi & Fantasy, Drama",A great watch.
+s4,TV Show,Title 4,David Fincher,France,07/04/2010,2008,PG-13,3 Season(s),Comedy,A great watch.
+s5,TV Show,Title 5,Quentin Tarantino,India,09/10/2010,2008,TV-MA,5 Season(s),"Comedy, Romantic Movies, Music & Musicals",A great watch.
+s6,Movie,Title 6,Ava DuVernay,Germany,04/28/2010,2010,TV-PG,118 min,"Comedy, Sports Movies",A great watch.
+s7,TV Show,Title 7,Unknown,India,06/07/2010,2008,TV-PG,6 Season(s),Horror Movies,A great watch.
+s8,Movie,Title 8,Jordan Peele,Canada,08/13/2010,2008,R,151 min,"Stand-Up Comedy, Action & Adventure, Documentary",A great watch.
+s9,Movie,Title 9,Ava DuVernay,India,01/26/2010,2008,TV-MA,121 min,Sports Movies,A great watch.
+s10,TV Show,Title 10,Ava DuVernay,United Kingdom,08/13/2010,2007,TV-MA,2 Season(s),International Movies,A great watch.
+s11,TV Show,Title 11,Jordan Peele,Germany,07/12/2010,2009,TV-MA,2 Season(s),"Crime TV Shows, Romantic Movies, Music & Musicals",A great watch.
+s12,Movie,Title 12,Martin Scorsese,South Korea,11/06/2010,2007,TV-14,146 min,Documentary,A great watch.
+s13,TV Show,Title 13,Jordan Peele,France,11/24/2010,2010,PG-13,6 Season(s),"Thrillers, Anime, Drama",A great watch.
+s14,TV Show,Title 14,Ava DuVernay,Spain,07/06/2010,2007,PG-13,1 Season(s),Thrillers,A great watch.
+s15,Movie,Title 15,Alfonso Cuarón,United Kingdom,09/20/2010,2009,TV-PG,89 min,"Thrillers, Sports Movies, International Movies",A great watch.
+s16,Movie,Title 16,Steven Spielberg,Canada,02/12/2010,2008,PG,100 min,"Horror Movies, Children & Family, Drama",A great watch.
+s17,Movie,Title 17,Jordan Peele,United Kingdom,08/27/2010,2010,TV-MA,167 min,Stand-Up Comedy,A great watch.
+s18,TV Show,Title 18,Quentin Tarantino,France,10/14/2010,2009,TV-14,5 Season(s),"Documentary, Thrillers, Anime",A great watch.
+s19,TV Show,Title 19,Martin Scorsese,Japan,08/04/2010,2009,TV-MA,2 Season(s),"Music & Musicals, Anime",A great watch.
+s20,Movie,Title 20,Martin Scorsese,United States,12/21/2010,2010,PG,99 min,"Action & Adventure, Drama, Comedy",A great watch.
+s21,Movie,Title 21,David Fincher,Mexico,08/07/2010,2009,TV-14,162 min,"Action & Adventure, Thrillers, International Movies",A great watch.
+s22,TV Show,Title 22,Bong Joon-ho,South Korea,02/22/2010,2007,TV-14,3 Season(s),"Action & Adventure, Comedy",A great watch.
+s23,Movie,Title 23,Martin Scorsese,Canada,01/13/2010,2008,TV-MA,172 min,"International Movies, Music & Musicals, Comedy",A great watch.
+s24,TV Show,Title 24,Martin Scorsese,Germany,03/09/2010,2007,PG-13,2 Season(s),Romantic Movies,A great watch.
+s25,Movie,Title 25,Quentin Tarantino,United Kingdom,09/27/2010,2010,TV-14,81 min,International Movies,A great watch.
+s26,TV Show,Title 26,Steven Spielberg,South Korea,07/02/2010,2009,TV-MA,4 Season(s),Sports Movies,A great watch.
+s27,TV Show,Title 27,Quentin Tarantino,France,12/26/2010,2007,TV-MA,2 Season(s),"Romantic Movies, Stand-Up Comedy",A great watch.
+s28,Movie,Title 28,David Fincher,Germany,12/11/2010,2010,TV-14,76 min,"Stand-Up Comedy, Anime, Drama",A great watch.
+s29,Movie,Title 29,David Fincher,India,02/28/2010,2009,R,78 min,Anime,A great watch.
+s30,Movie,Title 30,Martin Scorsese,South Korea,04/19/2010,2010,R,149 min,"Comedy, Crime TV Shows",A great watch.
+s31,TV Show,Title 31,Bong Joon-ho,United Kingdom,12/11/2010,2009,R,3 Season(s),"Action & Adventure, International Movies",A great watch.
+s32,TV Show,Title 32,David Fincher,India,02/01/2010,2007,TV-MA,5 Season(s),"Horror Movies, Sci-Fi & Fantasy",A great watch.
+s33,Movie,Title 33,Christopher Nolan,Germany,02/08/2010,2008,PG,106 min,"Thrillers, Documentary, Horror Movies",A great watch.
+s34,TV Show,Title 34,Martin Scorsese,United Kingdom,01/22/2010,2008,TV-MA,6 Season(s),"Sci-Fi & Fantasy, International Movies, Anime",A great watch.
+s35,Movie,Title 35,Alfonso Cuarón,Canada,05/20/2010,2009,R,161 min,"Anime, Documentary, Thrillers",A great watch.
+s36,TV Show,Title 36,Steven Spielberg,United States,02/21/2010,2007,TV-14,3 Season(s),"Children & Family, Thrillers, Drama",A great watch.
+s37,Movie,Title 37,Steven Spielberg,India,08/18/2010,2007,TV-MA,141 min,"Thrillers, Documentary, Stand-Up Comedy",A great watch.
+s38,Movie,Title 38,Christopher Nolan,United States,10/18/2010,2009,TV-14,125 min,"Drama, Sports Movies, Horror Movies",A great watch.
+s39,Movie,Title 39,Jordan Peele,South Korea,04/22/2010,2010,NR,115 min,"Action & Adventure, International Movies",A great watch.
+s40,Movie,Title 40,Steven Spielberg,United Kingdom,03/26/2010,2009,R,122 min,Sports Movies,A great watch.
+s41,TV Show,Title 41,Christopher Nolan,India,12/26/2010,2009,TV-14,3 Season(s),"Sci-Fi & Fantasy, International Movies",A great watch.
+s42,Movie,Title 42,Quentin Tarantino,Canada,08/12/2010,2008,TV-MA,175 min,"Action & Adventure, Music & Musicals",A great watch.
+s43,Movie,Title 43,Unknown,Spain,02/25/2010,2008,TV-14,114 min,"Horror Movies, Thrillers",A great watch.
+s44,TV Show,Title 44,Martin Scorsese,Mexico,05/06/2010,2008,TV-14,1 Season(s),Comedy,A great watch.
+s45,TV Show,Title 45,Steven Spielberg,South Korea,02/13/2010,2009,TV-MA,3 Season(s),"Crime TV Shows, Anime",A great watch.
+s46,Movie,Title 46,Martin Scorsese,France,11/11/2010,2008,TV-14,154 min,"Romantic Movies, Comedy",A great watch.
+s47,TV Show,Title 47,Bong Joon-ho,South Korea,05/18/2010,2009,R,2 Season(s),"Romantic Movies, Stand-Up Comedy",A great watch.
+s48,Movie,Title 48,Ava DuVernay,Canada,09/27/2010,2010,TV-14,108 min,"Crime TV Shows, Thrillers, Romantic Movies",A great watch.
+s49,TV Show,Title 49,Christopher Nolan,India,11/07/2010,2007,TV-MA,6 Season(s),"Children & Family, Music & Musicals",A great watch.
+s50,TV Show,Title 50,Quentin Tarantino,United Kingdom,04/22/2010,2008,TV-MA,2 Season(s),Sports Movies,A great watch.
+s51,Movie,Title 51,David Fincher,Canada,02/15/2010,2007,R,150 min,"Crime TV Shows, Sports Movies",A great watch.
+s52,TV Show,Title 52,Bong Joon-ho,Canada,03/21/2010,2010,TV-MA,1 Season(s),"Romantic Movies, Action & Adventure",A great watch.
+s53,TV Show,Title 53,Christopher Nolan,Germany,04/28/2010,2010,R,4 Season(s),Anime,A great watch.
+s54,TV Show,Title 54,Greta Gerwig,United Kingdom,12/17/2010,2007,PG-13,5 Season(s),"Crime TV Shows, Sports Movies",A great watch.
+s55,TV Show,Title 55,Quentin Tarantino,France,11/09/2011,2008,TV-14,6 Season(s),"Sci-Fi & Fantasy, Action & Adventure",A great watch.
+s56,TV Show,Title 56,Christopher Nolan,Canada,06/11/2011,2011,TV-14,2 Season(s),Thrillers,A great watch.
+s57,Movie,Title 57,Steven Spielberg,Canada,07/11/2011,2008,PG,123 min,"Action & Adventure, Comedy, Romantic Movies",A great watch.
+s58,TV Show,Title 58,Alfonso Cuarón,France,10/13/2011,2008,PG-13,1 Season(s),"Stand-Up Comedy, Drama, Sci-Fi & Fantasy",A great watch.
+s59,TV Show,Title 59,Ava DuVernay,South Korea,10/08/2011,2008,TV-14,2 Season(s),"Stand-Up Comedy, Music & Musicals, Anime",A great watch.
+s60,TV Show,Title 60,Christopher Nolan,Mexico,07/24/2011,2010,TV-PG,4 Season(s),"International Movies, Music & Musicals",A great watch.
+s61,TV Show,Title 61,Greta Gerwig,United Kingdom,02/21/2011,2008,TV-MA,2 Season(s),"Crime TV Shows, International Movies, Drama",A great watch.
+s62,TV Show,Title 62,Bong Joon-ho,France,06/11/2011,2008,PG,3 Season(s),"Action & Adventure, Children & Family",A great watch.
+s63,TV Show,Title 63,Unknown,India,09/02/2011,2009,PG-13,2 Season(s),Stand-Up Comedy,A great watch.
+s64,Movie,Title 64,Christopher Nolan,Canada,04/27/2011,2011,TV-MA,149 min,Action & Adventure,A great watch.
+s65,Movie,Title 65,David Fincher,Mexico,05/25/2011,2009,NR,91 min,"Action & Adventure, Children & Family, Stand-Up Comedy",A great watch.
+s66,Movie,Title 66,David Fincher,South Korea,02/19/2011,2011,TV-14,109 min,Thrillers,A great watch.
+s67,Movie,Title 67,Ava DuVernay,Mexico,12/27/2011,2010,PG-13,83 min,Crime TV Shows,A great watch.
+s68,Movie,Title 68,Unknown,Japan,11/12/2011,2011,TV-MA,134 min,"Anime, Romantic Movies",A great watch.
+s69,TV Show,Title 69,Christopher Nolan,South Korea,06/21/2011,2008,TV-MA,6 Season(s),"Comedy, Romantic Movies",A great watch.
+s70,TV Show,Title 70,David Fincher,France,08/15/2011,2008,TV-14,6 Season(s),"Sci-Fi & Fantasy, Anime, Music & Musicals",A great watch.
+s71,Movie,Title 71,David Fincher,South Korea,08/08/2011,2008,TV-14,142 min,Thrillers,A great watch.
+s72,TV Show,Title 72,Ava DuVernay,Mexico,04/12/2011,2009,R,3 Season(s),"Documentary, Children & Family",A great watch.
+s73,TV Show,Title 73,Jordan Peele,Canada,02/08/2011,2008,R,4 Season(s),"Drama, Anime, Action & Adventure",A great watch.
+s74,TV Show,Title 74,Quentin Tarantino,France,02/10/2011,2010,R,4 Season(s),"Sci-Fi & Fantasy, Drama",A great watch.
+s75,TV Show,Title 75,Greta Gerwig,France,06/14/2011,2009,TV-14,3 Season(s),"Anime, Music & Musicals",A great watch.
+s76,Movie,Title 76,Jordan Peele,United Kingdom,04/11/2011,2011,TV-MA,165 min,Stand-Up Comedy,A great watch.
+s77,TV Show,Title 77,Quentin Tarantino,France,09/20/2011,2009,TV-MA,1 Season(s),"Stand-Up Comedy, Crime TV Shows",A great watch.
+s78,Movie,Title 78,Steven Spielberg,Spain,09/05/2011,2009,TV-MA,75 min,"Drama, Stand-Up Comedy",A great watch.
+s79,Movie,Title 79,Ava DuVernay,Germany,02/28/2011,2011,TV-14,143 min,"Sports Movies, Sci-Fi & Fantasy, Children & Family",A great watch.
+s80,TV Show,Title 80,Martin Scorsese,South Korea,05/28/2011,2008,TV-14,1 Season(s),Drama,A great watch.
+s81,Movie,Title 81,Martin Scorsese,Spain,10/10/2011,2011,PG-13,101 min,Documentary,A great watch.
+s82,Movie,Title 82,David Fincher,Mexico,05/28/2011,2008,TV-MA,109 min,"Romantic Movies, Children & Family, Sports Movies",A great watch.
+s83,Movie,Title 83,Quentin Tarantino,United Kingdom,04/09/2011,2011,TV-PG,90 min,International Movies,A great watch.
+s84,Movie,Title 84,Steven Spielberg,Canada,08/23/2011,2008,TV-MA,107 min,Romantic Movies,A great watch.
+s85,TV Show,Title 85,David Fincher,Canada,11/08/2011,2009,TV-14,6 Season(s),"Sports Movies, Children & Family, Comedy",A great watch.
+s86,Movie,Title 86,Ava DuVernay,Mexico,02/02/2011,2010,PG-13,171 min,"Documentary, Thrillers, Music & Musicals",A great watch.
+s87,TV Show,Title 87,Jordan Peele,Spain,12/10/2011,2008,TV-14,3 Season(s),"Comedy, Children & Family",A great watch.
+s88,Movie,Title 88,Martin Scorsese,Canada,06/20/2011,2009,NR,73 min,"Drama, Romantic Movies, Stand-Up Comedy",A great watch.
+s89,Movie,Title 89,Jordan Peele,Germany,01/25/2011,2010,TV-G,130 min,"Sports Movies, Thrillers, Crime TV Shows",A great watch.
+s90,Movie,Title 90,Alfonso Cuarón,Japan,02/16/2011,2009,R,122 min,"Romantic Movies, International Movies, Children & Family",A great watch.
+s91,Movie,Title 91,Jordan Peele,United States,08/10/2011,2008,TV-14,174 min,"Romantic Movies, Stand-Up Comedy",A great watch.
+s92,TV Show,Title 92,Jordan Peele,Germany,07/28/2011,2011,TV-14,6 Season(s),"Horror Movies, Comedy",A great watch.
+s93,Movie,Title 93,Steven Spielberg,Canada,08/21/2011,2008,TV-MA,167 min,"Horror Movies, Crime TV Shows, Sci-Fi & Fantasy",A great watch.
+s94,Movie,Title 94,David Fincher,Canada,08/04/2011,2011,R,150 min,"Children & Family, Stand-Up Comedy",A great watch.
+s95,TV Show,Title 95,Martin Scorsese,United Kingdom,02/08/2011,2011,TV-14,4 Season(s),"Drama, Anime, Romantic Movies",A great watch.
+s96,TV Show,Title 96,Jordan Peele,United Kingdom,08/16/2011,2010,TV-14,4 Season(s),"Stand-Up Comedy, Thrillers, Romantic Movies",A great watch.
+s97,Movie,Title 97,Steven Spielberg,France,07/11/2011,2009,R,175 min,Thrillers,A great watch.
+s98,TV Show,Title 98,Jordan Peele,Spain,09/16/2011,2009,TV-14,3 Season(s),Children & Family,A great watch.
+s99,TV Show,Title 99,Bong Joon-ho,United States,04/19/2011,2008,TV-14,2 Season(s),Stand-Up Comedy,A great watch.
+s100,TV Show,Title 100,Steven Spielberg,United Kingdom,07/22/2011,2010,TV-14,4 Season(s),"Music & Musicals, Sci-Fi & Fantasy, Romantic Movies",A great watch.
+s101,TV Show,Title 101,Christopher Nolan,South Korea,08/04/2011,2008,PG,1 Season(s),Sports Movies,A great watch.
+s102,Movie,Title 102,Martin Scorsese,Japan,05/11/2011,2008,PG,153 min,Children & Family,A great watch.
+s103,TV Show,Title 103,Martin Scorsese,Canada,08/28/2011,2011,TV-PG,5 Season(s),"International Movies, Stand-Up Comedy",A great watch.
+s104,TV Show,Title 104,Martin Scorsese,Germany,02/14/2011,2011,TV-MA,6 Season(s),Stand-Up Comedy,A great watch.
+s105,TV Show,Title 105,Alfonso Cuarón,Japan,06/26/2011,2011,TV-14,3 Season(s),Drama,A great watch.
+s106,Movie,Title 106,David Fincher,South Korea,03/06/2011,2010,TV-PG,80 min,"Romantic Movies, Crime TV Shows, International Movies",A great watch.
+s107,Movie,Title 107,Ava DuVernay,Germany,03/08/2011,2008,TV-MA,151 min,"Music & Musicals, Crime TV Shows",A great watch.
+s108,Movie,Title 108,Greta Gerwig,Japan,11/18/2011,2010,TV-Y7,79 min,"Music & Musicals, Thrillers",A great watch.
+s109,TV Show,Title 109,Bong Joon-ho,Germany,08/28/2011,2009,TV-MA,2 Season(s),"Romantic Movies, Stand-Up Comedy, Thrillers",A great watch.
+s110,TV Show,Title 110,Bong Joon-ho,France,12/10/2011,2011,TV-MA,6 Season(s),"Horror Movies, Crime TV Shows, Thrillers",A great watch.
+s111,Movie,Title 111,Unknown,Canada,04/20/2011,2009,TV-PG,98 min,"Stand-Up Comedy, Children & Family, Thrillers",A great watch.
+s112,Movie,Title 112,David Fincher,Japan,01/10/2011,2008,R,74 min,"Comedy, International Movies, Sports Movies",A great watch.
+s113,Movie,Title 113,Jordan Peele,Japan,07/06/2011,2010,TV-PG,86 min,"Horror Movies, Stand-Up Comedy",A great watch.
+s114,TV Show,Title 114,Alfonso Cuarón,India,08/26/2011,2009,TV-14,6 Season(s),Thrillers,A great watch.
+s115,Movie,Title 115,Jordan Peele,Japan,04/28/2011,2008,TV-MA,178 min,Sci-Fi & Fantasy,A great watch.
+s116,TV Show,Title 116,Unknown,France,09/04/2011,2008,TV-PG,3 Season(s),Thrillers,A great watch.
+s117,TV Show,Title 117,Jordan Peele,Japan,04/16/2011,2011,TV-G,5 Season(s),International Movies,A great watch.
+s118,Movie,Title 118,Christopher Nolan,United States,12/10/2011,2008,G,84 min,"Comedy, International Movies, Children & Family",A great watch.
+s119,TV Show,Title 119,Greta Gerwig,Japan,04/18/2011,2010,R,4 Season(s),"Comedy, Music & Musicals",A great watch.
+s120,TV Show,Title 120,David Fincher,South Korea,07/21/2011,2011,G,4 Season(s),"Stand-Up Comedy, Music & Musicals, Documentary",A great watch.
+s121,TV Show,Title 121,Quentin Tarantino,Japan,06/07/2011,2008,TV-MA,4 Season(s),Stand-Up Comedy,A great watch.
+s122,TV Show,Title 122,Martin Scorsese,Germany,01/13/2011,2009,TV-MA,2 Season(s),"Music & Musicals, International Movies, Horror Movies",A great watch.
+s123,Movie,Title 123,Christopher Nolan,Mexico,01/26/2011,2009,TV-MA,101 min,"International Movies, Crime TV Shows, Drama",A great watch.
+s124,Movie,Title 124,David Fincher,United States,06/25/2011,2010,TV-MA,170 min,"Action & Adventure, Sports Movies, Music & Musicals",A great watch.
+s125,Movie,Title 125,Unknown,United States,05/26/2011,2010,TV-MA,84 min,Anime,A great watch.
+s126,TV Show,Title 126,Steven Spielberg,United Kingdom,06/01/2011,2010,PG-13,3 Season(s),Crime TV Shows,A great watch.
+s127,Movie,Title 127,Jordan Peele,Canada,06/17/2011,2011,G,127 min,"Comedy, Children & Family, Sports Movies",A great watch.
+s128,Movie,Title 128,Steven Spielberg,United States,09/10/2011,2008,TV-Y7,152 min,"Sci-Fi & Fantasy, Sports Movies, International Movies",A great watch.
+s129,TV Show,Title 129,Martin Scorsese,Japan,08/23/2011,2008,TV-PG,1 Season(s),"International Movies, Comedy",A great watch.
+s130,Movie,Title 130,David Fincher,Spain,10/21/2011,2009,TV-MA,118 min,Thrillers,A great watch.
+s131,TV Show,Title 131,Greta Gerwig,Canada,12/04/2011,2010,TV-14,4 Season(s),Sci-Fi & Fantasy,A great watch.
+s132,TV Show,Title 132,Unknown,France,02/11/2011,2008,TV-14,3 Season(s),"Romantic Movies, Stand-Up Comedy",A great watch.
+s133,Movie,Title 133,Bong Joon-ho,India,02/27/2011,2011,PG-13,81 min,"Music & Musicals, Children & Family, Comedy",A great watch.
+s134,TV Show,Title 134,Martin Scorsese,South Korea,01/19/2011,2009,TV-14,6 Season(s),Anime,A great watch.
+s135,TV Show,Title 135,Jordan Peele,Canada,05/12/2011,2011,TV-MA,5 Season(s),"Drama, Thrillers, Crime TV Shows",A great watch.
+s136,TV Show,Title 136,Ava DuVernay,Mexico,02/12/2011,2009,TV-MA,1 Season(s),Sports Movies,A great watch.
+s137,TV Show,Title 137,Unknown,France,10/22/2011,2011,TV-MA,5 Season(s),"Sci-Fi & Fantasy, Sports Movies, Crime TV Shows",A great watch.
+s138,TV Show,Title 138,David Fincher,South Korea,06/01/2011,2010,TV-MA,2 Season(s),"Sci-Fi & Fantasy, Thrillers, Horror Movies",A great watch.
+s139,Movie,Title 139,Greta Gerwig,Japan,09/07/2011,2008,TV-MA,123 min,Stand-Up Comedy,A great watch.
+s140,TV Show,Title 140,Christopher Nolan,Mexico,10/03/2011,2011,TV-MA,2 Season(s),"Horror Movies, Sci-Fi & Fantasy, Crime TV Shows",A great watch.
+s141,Movie,Title 141,Ava DuVernay,Canada,07/16/2011,2008,PG-13,123 min,"Children & Family, International Movies",A great watch.
+s142,Movie,Title 142,Unknown,France,05/22/2011,2008,TV-MA,137 min,"Romantic Movies, Comedy",A great watch.
+s143,TV Show,Title 143,Ava DuVernay,Japan,05/07/2011,2010,TV-MA,3 Season(s),"Drama, Music & Musicals, Action & Adventure",A great watch.
+s144,TV Show,Title 144,Jordan Peele,Japan,07/18/2011,2010,TV-MA,5 Season(s),"Romantic Movies, Documentary, Sports Movies",A great watch.
+s145,Movie,Title 145,Bong Joon-ho,Mexico,02/28/2011,2009,TV-14,143 min,"Drama, Children & Family",A great watch.
+s146,TV Show,Title 146,Greta Gerwig,Japan,01/11/2011,2010,TV-MA,5 Season(s),"Comedy, Romantic Movies",A great watch.
+s147,Movie,Title 147,Ava DuVernay,Japan,10/13/2011,2011,TV-MA,120 min,Romantic Movies,A great watch.
+s148,Movie,Title 148,Alfonso Cuarón,Japan,11/04/2011,2010,R,169 min,Anime,A great watch.
+s149,Movie,Title 149,David Fincher,United Kingdom,03/09/2011,2010,PG-13,92 min,Comedy,A great watch.
+s150,Movie,Title 150,David Fincher,Mexico,11/16/2011,2008,TV-14,166 min,Sci-Fi & Fantasy,A great watch.
+s151,TV Show,Title 151,Ava DuVernay,France,02/16/2011,2008,TV-PG,6 Season(s),"Horror Movies, Documentary, Children & Family",A great watch.
+s152,TV Show,Title 152,Ava DuVernay,India,08/02/2011,2011,R,3 Season(s),"Comedy, Thrillers, Children & Family",A great watch.
+s153,Movie,Title 153,David Fincher,Canada,08/19/2011,2011,TV-14,127 min,"Crime TV Shows, Anime, Romantic Movies",A great watch.
+s154,TV Show,Title 154,Martin Scorsese,Spain,02/26/2011,2009,R,6 Season(s),"Documentary, Drama, Children & Family",A great watch.
+s155,Movie,Title 155,Alfonso Cuarón,France,09/20/2012,2011,TV-14,116 min,"Children & Family, Music & Musicals, Anime",A great watch.
+s156,TV Show,Title 156,Alfonso Cuarón,India,11/21/2012,2010,TV-PG,1 Season(s),"Crime TV Shows, Drama, Sci-Fi & Fantasy",A great watch.
+s157,TV Show,Title 157,Martin Scorsese,Mexico,11/20/2012,2011,R,3 Season(s),"Thrillers, Stand-Up Comedy",A great watch.
+s158,TV Show,Title 158,Martin Scorsese,France,11/13/2012,2011,TV-PG,5 Season(s),"International Movies, Stand-Up Comedy",A great watch.
+s159,TV Show,Title 159,Unknown,South Korea,12/27/2012,2012,TV-14,6 Season(s),International Movies,A great watch.
+s160,Movie,Title 160,Quentin Tarantino,United Kingdom,04/11/2012,2009,TV-MA,94 min,"Thrillers, Documentary",A great watch.
+s161,TV Show,Title 161,Alfonso Cuarón,Mexico,09/27/2012,2012,TV-MA,6 Season(s),Anime,A great watch.
+s162,TV Show,Title 162,Greta Gerwig,United States,03/27/2012,2011,TV-14,6 Season(s),Documentary,A great watch.
+s163,Movie,Title 163,Jordan Peele,Canada,12/26/2012,2009,TV-14,99 min,"Crime TV Shows, Thrillers",A great watch.
+s164,TV Show,Title 164,Ava DuVernay,South Korea,11/19/2012,2009,TV-14,4 Season(s),Horror Movies,A great watch.
+s165,TV Show,Title 165,Steven Spielberg,Germany,04/26/2012,2011,PG,3 Season(s),Sports Movies,A great watch.
+s166,Movie,Title 166,Greta Gerwig,Spain,05/03/2012,2011,TV-MA,104 min,"Sports Movies, Anime, Comedy",A great watch.
+s167,TV Show,Title 167,Steven Spielberg,South Korea,04/27/2012,2009,TV-MA,3 Season(s),Music & Musicals,A great watch.
+s168,TV Show,Title 168,Alfonso Cuarón,India,02/12/2012,2011,PG,1 Season(s),Romantic Movies,A great watch.
+s169,TV Show,Title 169,Christopher Nolan,Germany,01/10/2012,2009,TV-14,6 Season(s),Documentary,A great watch.
+s170,Movie,Title 170,David Fincher,Spain,05/07/2012,2011,TV-14,140 min,Drama,A great watch.
+s171,TV Show,Title 171,Unknown,Mexico,02/02/2012,2011,TV-14,4 Season(s),Thrillers,A great watch.
+s172,Movie,Title 172,Christopher Nolan,France,01/21/2012,2011,TV-14,161 min,"Crime TV Shows, Anime",A great watch.
+s173,TV Show,Title 173,Alfonso Cuarón,India,07/06/2012,2012,NR,5 Season(s),Crime TV Shows,A great watch.
+s174,Movie,Title 174,Ava DuVernay,United States,01/21/2012,2009,TV-14,117 min,"Sports Movies, Children & Family",A great watch.
+s175,Movie,Title 175,David Fincher,Japan,11/21/2012,2012,TV-MA,168 min,"Action & Adventure, Stand-Up Comedy",A great watch.
+s176,TV Show,Title 176,Greta Gerwig,United Kingdom,03/27/2012,2009,PG-13,6 Season(s),"Horror Movies, Sports Movies, International Movies",A great watch.
+s177,Movie,Title 177,Quentin Tarantino,United States,05/07/2012,2012,TV-14,171 min,"Sci-Fi & Fantasy, Children & Family, Drama",A great watch.
+s178,TV Show,Title 178,Quentin Tarantino,France,08/09/2012,2012,TV-14,6 Season(s),"Romantic Movies, Sports Movies, Anime",A great watch.
+s179,Movie,Title 179,Greta Gerwig,South Korea,06/14/2012,2009,TV-14,165 min,"Horror Movies, Thrillers, Comedy",A great watch.
+s180,Movie,Title 180,Martin Scorsese,South Korea,06/26/2012,2010,TV-MA,172 min,"Stand-Up Comedy, Children & Family",A great watch.
+s181,Movie,Title 181,Greta Gerwig,Mexico,02/11/2012,2010,R,109 min,"Thrillers, Horror Movies, Comedy",A great watch.
+s182,Movie,Title 182,Bong Joon-ho,France,01/24/2012,2010,TV-PG,148 min,"Children & Family, Horror Movies, Music & Musicals",A great watch.
+s183,Movie,Title 183,Unknown,United Kingdom,11/13/2012,2010,NR,135 min,International Movies,A great watch.
+s184,Movie,Title 184,Unknown,Japan,01/05/2012,2012,TV-14,100 min,"International Movies, Sci-Fi & Fantasy, Children & Family",A great watch.
+s185,Movie,Title 185,Martin Scorsese,Mexico,06/12/2012,2009,TV-MA,167 min,"Documentary, International Movies, Children & Family",A great watch.
+s186,TV Show,Title 186,Christopher Nolan,Germany,05/08/2012,2012,TV-14,1 Season(s),"Horror Movies, International Movies",A great watch.
+s187,Movie,Title 187,Ava DuVernay,Germany,12/15/2012,2011,TV-MA,148 min,"Sci-Fi & Fantasy, Thrillers",A great watch.
+s188,Movie,Title 188,Unknown,Japan,03/23/2012,2009,R,81 min,Children & Family,A great watch.
+s189,Movie,Title 189,Alfonso Cuarón,Spain,03/23/2012,2011,TV-MA,171 min,"Anime, Thrillers, Sports Movies",A great watch.
+s190,Movie,Title 190,David Fincher,Japan,08/01/2012,2010,TV-14,140 min,Action & Adventure,A great watch.
+s191,Movie,Title 191,Bong Joon-ho,South Korea,05/13/2012,2009,PG,137 min,"Music & Musicals, Comedy, Sports Movies",A great watch.
+s192,Movie,Title 192,Unknown,Spain,11/03/2012,2009,TV-14,129 min,Horror Movies,A great watch.
+s193,Movie,Title 193,Martin Scorsese,Spain,09/28/2012,2012,TV-MA,176 min,Romantic Movies,A great watch.
+s194,Movie,Title 194,Ava DuVernay,India,12/08/2012,2010,TV-MA,136 min,Horror Movies,A great watch.
+s195,TV Show,Title 195,Unknown,United Kingdom,05/20/2012,2012,TV-PG,5 Season(s),International Movies,A great watch.
+s196,Movie,Title 196,David Fincher,United States,10/24/2012,2010,PG,177 min,International Movies,A great watch.
+s197,Movie,Title 197,Quentin Tarantino,Mexico,11/25/2012,2010,TV-14,153 min,Drama,A great watch.
+s198,Movie,Title 198,Quentin Tarantino,South Korea,09/10/2012,2010,TV-MA,131 min,"Music & Musicals, International Movies",A great watch.
+s199,Movie,Title 199,Alfonso Cuarón,Mexico,07/16/2012,2009,TV-MA,96 min,"Drama, Documentary, Children & Family",A great watch.
+s200,TV Show,Title 200,Quentin Tarantino,Germany,06/17/2013,2013,TV-MA,3 Season(s),"Documentary, Sci-Fi & Fantasy",A great watch.
+s201,TV Show,Title 201,David Fincher,South Korea,02/02/2013,2011,TV-MA,4 Season(s),Documentary,A great watch.
+s202,Movie,Title 202,Christopher Nolan,Germany,12/11/2013,2012,TV-Y7,167 min,"Music & Musicals, Crime TV Shows",A great watch.
+s203,TV Show,Title 203,Jordan Peele,Germany,08/01/2013,2013,NR,4 Season(s),"Music & Musicals, Thrillers",A great watch.
+s204,Movie,Title 204,Jordan Peele,United States,05/16/2013,2010,PG,106 min,"Horror Movies, Drama, Sports Movies",A great watch.
+s205,TV Show,Title 205,Alfonso Cuarón,United States,05/24/2013,2011,TV-14,4 Season(s),Music & Musicals,A great watch.
+s206,Movie,Title 206,Jordan Peele,France,02/13/2013,2010,PG,167 min,"Anime, Thrillers",A great watch.
+s207,Movie,Title 207,Alfonso Cuarón,United Kingdom,07/12/2013,2011,TV-MA,141 min,Comedy,A great watch.
+s208,TV Show,Title 208,Jordan Peele,Germany,03/23/2013,2011,TV-MA,4 Season(s),"Drama, Music & Musicals, Sports Movies",A great watch.
+s209,Movie,Title 209,Ava DuVernay,Mexico,06/06/2013,2010,TV-14,148 min,"Music & Musicals, Crime TV Shows",A great watch.
+s210,TV Show,Title 210,Martin Scorsese,South Korea,01/12/2013,2011,TV-PG,6 Season(s),"Crime TV Shows, Thrillers, Children & Family",A great watch.
+s211,Movie,Title 211,Steven Spielberg,Mexico,10/19/2013,2012,TV-14,162 min,"Children & Family, Thrillers, International Movies",A great watch.
+s212,TV Show,Title 212,Martin Scorsese,Canada,11/08/2013,2013,TV-MA,5 Season(s),Sports Movies,A great watch.
+s213,TV Show,Title 213,David Fincher,Germany,12/07/2013,2010,PG,5 Season(s),"Documentary, Romantic Movies",A great watch.
+s214,Movie,Title 214,Bong Joon-ho,Japan,09/11/2013,2010,NR,137 min,"Documentary, Anime, Action & Adventure",A great watch.
+s215,TV Show,Title 215,Greta Gerwig,Canada,11/25/2013,2011,NR,5 Season(s),"Horror Movies, Anime, Music & Musicals",A great watch.
+s216,TV Show,Title 216,Greta Gerwig,Japan,05/23/2013,2012,TV-14,6 Season(s),"Thrillers, Action & Adventure, Music & Musicals",A great watch.
+s217,TV Show,Title 217,Alfonso Cuarón,United Kingdom,11/18/2013,2010,TV-MA,4 Season(s),"Comedy, Crime TV Shows",A great watch.
+s218,TV Show,Title 218,Quentin Tarantino,Spain,11/09/2013,2010,TV-MA,2 Season(s),"Comedy, Horror Movies, Children & Family",A great watch.
+s219,TV Show,Title 219,Steven Spielberg,Spain,10/24/2013,2012,TV-MA,2 Season(s),Comedy,A great watch.
+s220,Movie,Title 220,Unknown,United Kingdom,07/11/2013,2010,TV-MA,82 min,Comedy,A great watch.
+s221,Movie,Title 221,Ava DuVernay,Japan,08/21/2013,2012,TV-MA,166 min,"International Movies, Children & Family",A great watch.
+s222,Movie,Title 222,Bong Joon-ho,United Kingdom,10/08/2013,2013,G,92 min,International Movies,A great watch.
+s223,Movie,Title 223,Steven Spielberg,France,03/24/2013,2011,TV-PG,74 min,"Sci-Fi & Fantasy, Children & Family",A great watch.
+s224,Movie,Title 224,Jordan Peele,Germany,11/18/2013,2010,TV-MA,87 min,"Thrillers, Children & Family",A great watch.
+s225,Movie,Title 225,Christopher Nolan,United States,08/21/2013,2011,R,161 min,"Documentary, Stand-Up Comedy",A great watch.
+s226,TV Show,Title 226,Jordan Peele,Japan,03/20/2013,2010,TV-MA,4 Season(s),"International Movies, Sci-Fi & Fantasy, Action & Adventure",A great watch.
+s227,Movie,Title 227,Ava DuVernay,South Korea,08/11/2013,2012,TV-MA,70 min,Documentary,A great watch.
+s228,TV Show,Title 228,Unknown,Japan,12/19/2013,2013,R,3 Season(s),"Thrillers, Crime TV Shows",A great watch.
+s229,Movie,Title 229,Martin Scorsese,France,03/13/2013,2011,TV-14,158 min,"Comedy, Children & Family, Thrillers",A great watch.
+s230,Movie,Title 230,David Fincher,Japan,08/05/2013,2010,TV-14,165 min,Documentary,A great watch.
+s231,TV Show,Title 231,Greta Gerwig,Spain,04/22/2013,2013,R,5 Season(s),"Sci-Fi & Fantasy, International Movies, Action & Adventure",A great watch.
+s232,Movie,Title 232,Alfonso Cuarón,Spain,09/07/2013,2012,TV-14,91 min,"Comedy, Drama, Anime",A great watch.
+s233,Movie,Title 233,Christopher Nolan,Spain,09/15/2013,2013,TV-14,128 min,"Crime TV Shows, Children & Family, Comedy",A great watch.
+s234,Movie,Title 234,Ava DuVernay,United States,05/24/2013,2013,PG-13,120 min,"Children & Family, International Movies, Sci-Fi & Fantasy",A great watch.
+s235,Movie,Title 235,Steven Spielberg,India,06/23/2013,2013,TV-Y7,139 min,Romantic Movies,A great watch.
+s236,TV Show,Title 236,Unknown,South Korea,07/06/2013,2012,TV-14,6 Season(s),Thrillers,A great watch.
+s237,TV Show,Title 237,Alfonso Cuarón,India,07/03/2013,2012,TV-MA,6 Season(s),"Sports Movies, Romantic Movies",A great watch.
+s238,TV Show,Title 238,Greta Gerwig,Spain,01/25/2013,2013,TV-14,3 Season(s),"Documentary, Stand-Up Comedy, Action & Adventure",A great watch.
+s239,TV Show,Title 239,Quentin Tarantino,India,08/12/2013,2012,TV-MA,3 Season(s),Action & Adventure,A great watch.
+s240,TV Show,Title 240,Steven Spielberg,Germany,04/03/2013,2013,TV-PG,5 Season(s),"Sci-Fi & Fantasy, Drama, Action & Adventure",A great watch.
+s241,Movie,Title 241,Jordan Peele,Canada,01/13/2013,2010,PG-13,99 min,Stand-Up Comedy,A great watch.
+s242,Movie,Title 242,David Fincher,Japan,05/08/2013,2011,TV-MA,143 min,Anime,A great watch.
+s243,Movie,Title 243,David Fincher,United Kingdom,05/09/2013,2013,TV-PG,141 min,"Anime, Action & Adventure, Romantic Movies",A great watch.
+s244,TV Show,Title 244,Alfonso Cuarón,South Korea,11/22/2013,2010,TV-14,5 Season(s),"Children & Family, Drama, Horror Movies",A great watch.
+s245,TV Show,Title 245,Ava DuVernay,United Kingdom,09/16/2013,2012,PG-13,2 Season(s),"Documentary, Sci-Fi & Fantasy",A great watch.
+s246,Movie,Title 246,Ava DuVernay,Canada,09/05/2013,2010,TV-14,101 min,"Romantic Movies, Music & Musicals, Anime",A great watch.
+s247,Movie,Title 247,Ava DuVernay,South Korea,02/18/2013,2012,R,76 min,"Sports Movies, Horror Movies",A great watch.
+s248,Movie,Title 248,Quentin Tarantino,Japan,10/24/2013,2012,TV-14,131 min,Action & Adventure,A great watch.
+s249,Movie,Title 249,Greta Gerwig,Canada,04/24/2013,2013,R,165 min,Music & Musicals,A great watch.
+s250,Movie,Title 250,Greta Gerwig,Spain,09/11/2013,2011,R,118 min,"Music & Musicals, Action & Adventure",A great watch.
+s251,TV Show,Title 251,Greta Gerwig,Japan,08/15/2013,2013,TV-G,6 Season(s),"Horror Movies, Anime",A great watch.
+s252,TV Show,Title 252,Christopher Nolan,United States,10/28/2013,2012,TV-MA,6 Season(s),"Romantic Movies, Drama",A great watch.
+s253,TV Show,Title 253,Quentin Tarantino,Germany,06/08/2013,2010,TV-PG,5 Season(s),"Documentary, Action & Adventure",A great watch.
+s254,TV Show,Title 254,Christopher Nolan,Japan,08/24/2013,2010,TV-MA,4 Season(s),"Sci-Fi & Fantasy, Sports Movies",A great watch.
+s255,TV Show,Title 255,Steven Spielberg,India,09/21/2013,2013,G,5 Season(s),Music & Musicals,A great watch.
+s256,Movie,Title 256,Christopher Nolan,United States,03/27/2013,2012,TV-MA,78 min,Romantic Movies,A great watch.
+s257,TV Show,Title 257,Greta Gerwig,United States,11/22/2013,2010,TV-MA,6 Season(s),"Drama, Crime TV Shows",A great watch.
+s258,TV Show,Title 258,Ava DuVernay,United States,09/24/2013,2011,TV-14,5 Season(s),Drama,A great watch.
+s259,TV Show,Title 259,Quentin Tarantino,Mexico,02/17/2013,2012,TV-PG,2 Season(s),Comedy,A great watch.
+s260,TV Show,Title 260,David Fincher,Canada,02/12/2013,2010,TV-Y7,4 Season(s),"Sci-Fi & Fantasy, Romantic Movies",A great watch.
+s261,Movie,Title 261,Bong Joon-ho,South Korea,02/21/2013,2013,TV-14,81 min,"International Movies, Sports Movies",A great watch.
+s262,TV Show,Title 262,Greta Gerwig,South Korea,01/23/2013,2012,R,1 Season(s),International Movies,A great watch.
+s263,TV Show,Title 263,David Fincher,Germany,01/08/2013,2012,TV-MA,6 Season(s),"Sports Movies, Comedy, Anime",A great watch.
+s264,Movie,Title 264,Alfonso Cuarón,United States,10/22/2013,2013,NR,92 min,"Music & Musicals, Thrillers, Anime",A great watch.
+s265,Movie,Title 265,Bong Joon-ho,Spain,05/06/2013,2012,TV-14,142 min,"Sports Movies, Romantic Movies, Comedy",A great watch.
+s266,Movie,Title 266,Bong Joon-ho,Canada,12/12/2013,2013,PG,82 min,"Stand-Up Comedy, Comedy, Anime",A great watch.
+s267,TV Show,Title 267,Unknown,France,07/25/2013,2011,PG-13,1 Season(s),"Sci-Fi & Fantasy, Crime TV Shows, Sports Movies",A great watch.
+s268,TV Show,Title 268,Unknown,Mexico,09/13/2013,2010,R,2 Season(s),"Action & Adventure, Horror Movies",A great watch.
+s269,Movie,Title 269,Christopher Nolan,South Korea,12/03/2013,2013,R,104 min,"Thrillers, Sci-Fi & Fantasy, Action & Adventure",A great watch.
+s270,Movie,Title 270,Greta Gerwig,Japan,02/03/2013,2013,PG-13,109 min,"Romantic Movies, Horror Movies, Sports Movies",A great watch.
+s271,Movie,Title 271,Jordan Peele,Spain,03/14/2013,2010,TV-14,141 min,Comedy,A great watch.
+s272,Movie,Title 272,Bong Joon-ho,United States,09/03/2013,2011,TV-MA,180 min,Horror Movies,A great watch.
+s273,TV Show,Title 273,Bong Joon-ho,United Kingdom,09/08/2013,2012,TV-MA,6 Season(s),Stand-Up Comedy,A great watch.
+s274,TV Show,Title 274,Bong Joon-ho,France,02/06/2013,2010,TV-14,3 Season(s),"Children & Family, Documentary",A great watch.
+s275,Movie,Title 275,David Fincher,Canada,12/21/2013,2010,TV-14,146 min,"Thrillers, Action & Adventure",A great watch.
+s276,Movie,Title 276,Alfonso Cuarón,Germany,06/27/2013,2010,TV-14,172 min,"Drama, Romantic Movies",A great watch.
+s277,Movie,Title 277,Christopher Nolan,South Korea,12/07/2013,2010,NR,110 min,"Horror Movies, Crime TV Shows",A great watch.
+s278,TV Show,Title 278,Bong Joon-ho,France,10/26/2013,2012,PG-13,3 Season(s),"Stand-Up Comedy, International Movies, Children & Family",A great watch.
+s279,TV Show,Title 279,Jordan Peele,United States,04/19/2013,2012,NR,6 Season(s),"Comedy, Crime TV Shows",A great watch.
+s280,Movie,Title 280,Greta Gerwig,United Kingdom,12/03/2014,2011,TV-PG,156 min,"Sci-Fi & Fantasy, Thrillers",A great watch.
+s281,Movie,Title 281,Greta Gerwig,Mexico,12/14/2014,2011,TV-14,79 min,"International Movies, Documentary",A great watch.
+s282,TV Show,Title 282,Jordan Peele,Mexico,07/18/2014,2014,TV-PG,3 Season(s),"Anime, Sports Movies, Stand-Up Comedy",A great watch.
+s283,Movie,Title 283,Unknown,Mexico,04/22/2014,2012,TV-MA,91 min,Sci-Fi & Fantasy,A great watch.
+s284,TV Show,Title 284,Quentin Tarantino,Spain,02/01/2014,2014,PG-13,3 Season(s),"Sci-Fi & Fantasy, Romantic Movies",A great watch.
+s285,Movie,Title 285,Steven Spielberg,Germany,08/25/2014,2013,TV-MA,114 min,"Horror Movies, Romantic Movies",A great watch.
+s286,TV Show,Title 286,Alfonso Cuarón,Germany,12/05/2014,2012,PG-13,3 Season(s),Comedy,A great watch.
+s287,TV Show,Title 287,Martin Scorsese,France,08/24/2014,2011,TV-MA,3 Season(s),"Children & Family, Comedy",A great watch.
+s288,Movie,Title 288,Christopher Nolan,Canada,06/21/2014,2014,TV-14,156 min,Sports Movies,A great watch.
+s289,Movie,Title 289,Christopher Nolan,United Kingdom,08/08/2014,2011,R,150 min,"Anime, Romantic Movies",A great watch.
+s290,TV Show,Title 290,Bong Joon-ho,South Korea,10/07/2014,2011,TV-MA,5 Season(s),"Drama, Stand-Up Comedy",A great watch.
+s291,Movie,Title 291,Martin Scorsese,Spain,12/26/2014,2014,TV-MA,143 min,Thrillers,A great watch.
+s292,TV Show,Title 292,Unknown,Japan,02/09/2014,2011,TV-PG,5 Season(s),Children & Family,A great watch.
+s293,TV Show,Title 293,Ava DuVernay,Mexico,08/20/2014,2013,TV-PG,6 Season(s),"Comedy, Horror Movies, Sports Movies",A great watch.
+s294,Movie,Title 294,Christopher Nolan,Spain,05/04/2014,2013,TV-14,117 min,"Comedy, Action & Adventure",A great watch.
+s295,Movie,Title 295,Christopher Nolan,Germany,08/21/2014,2013,TV-MA,141 min,"Romantic Movies, Music & Musicals, Documentary",A great watch.
+s296,Movie,Title 296,Greta Gerwig,United Kingdom,10/02/2014,2012,TV-MA,71 min,"Sports Movies, Children & Family",A great watch.
+s297,TV Show,Title 297,Greta Gerwig,Germany,07/22/2014,2011,TV-MA,4 Season(s),"Anime, International Movies, Children & Family",A great watch.
+s298,Movie,Title 298,Ava DuVernay,United Kingdom,01/09/2014,2013,PG-13,138 min,Thrillers,A great watch.
+s299,TV Show,Title 299,Steven Spielberg,Germany,02/09/2014,2012,TV-PG,5 Season(s),"Anime, Comedy, Crime TV Shows",A great watch.
+s300,TV Show,Title 300,Steven Spielberg,Germany,11/25/2014,2013,TV-MA,3 Season(s),Stand-Up Comedy,A great watch.
+s301,Movie,Title 301,David Fincher,South Korea,04/07/2014,2012,TV-MA,180 min,"Sports Movies, Comedy",A great watch.
+s302,Movie,Title 302,Alfonso Cuarón,Spain,04/26/2014,2014,TV-MA,142 min,Sports Movies,A great watch.
+s303,Movie,Title 303,Jordan Peele,India,05/19/2014,2012,TV-MA,179 min,"Stand-Up Comedy, Thrillers",A great watch.
+s304,TV Show,Title 304,Christopher Nolan,Japan,11/05/2014,2013,PG,2 Season(s),Thrillers,A great watch.
+s305,TV Show,Title 305,Greta Gerwig,India,11/09/2014,2011,TV-PG,4 Season(s),"Documentary, Crime TV Shows",A great watch.
+s306,Movie,Title 306,Greta Gerwig,Japan,05/23/2014,2012,TV-PG,128 min,"Anime, Stand-Up Comedy",A great watch.
+s307,Movie,Title 307,Jordan Peele,South Korea,12/12/2014,2014,TV-MA,171 min,"Children & Family, International Movies, Sports Movies",A great watch.
+s308,TV Show,Title 308,Jordan Peele,Mexico,05/11/2014,2012,TV-MA,3 Season(s),Children & Family,A great watch.
+s309,TV Show,Title 309,Greta Gerwig,United States,01/02/2014,2014,TV-MA,6 Season(s),"Music & Musicals, International Movies",A great watch.
+s310,Movie,Title 310,Ava DuVernay,United Kingdom,07/07/2014,2013,PG,153 min,"Children & Family, Drama",A great watch.
+s311,TV Show,Title 311,Unknown,United Kingdom,06/09/2014,2014,TV-MA,3 Season(s),International Movies,A great watch.
+s312,TV Show,Title 312,Martin Scorsese,United States,07/21/2014,2014,TV-MA,6 Season(s),"Stand-Up Comedy, Sci-Fi & Fantasy, Action & Adventure",A great watch.
+s313,Movie,Title 313,Steven Spielberg,Japan,04/17/2014,2011,PG-13,71 min,Crime TV Shows,A great watch.
+s314,TV Show,Title 314,Martin Scorsese,India,04/13/2014,2014,TV-14,6 Season(s),"Documentary, Children & Family, Comedy",A great watch.
+s315,TV Show,Title 315,Jordan Peele,Mexico,03/21/2014,2013,TV-MA,1 Season(s),Romantic Movies,A great watch.
+s316,Movie,Title 316,David Fincher,Germany,04/21/2014,2013,PG,122 min,"Horror Movies, Stand-Up Comedy",A great watch.
+s317,Movie,Title 317,Bong Joon-ho,Japan,02/19/2014,2011,PG-13,114 min,Documentary,A great watch.
+s318,Movie,Title 318,Steven Spielberg,France,04/18/2014,2012,TV-MA,169 min,"International Movies, Comedy",A great watch.
+s319,Movie,Title 319,Bong Joon-ho,India,01/26/2014,2013,TV-MA,133 min,"Romantic Movies, Thrillers, International Movies",A great watch.
+s320,Movie,Title 320,David Fincher,South Korea,06/05/2014,2011,TV-14,180 min,"Music & Musicals, Drama, Horror Movies",A great watch.
+s321,Movie,Title 321,Ava DuVernay,Canada,01/19/2014,2014,TV-MA,71 min,"Sci-Fi & Fantasy, Comedy",A great watch.
+s322,Movie,Title 322,Bong Joon-ho,India,11/23/2014,2011,R,124 min,"Anime, Thrillers",A great watch.
+s323,Movie,Title 323,Christopher Nolan,Spain,02/17/2014,2013,TV-14,173 min,"Comedy, Thrillers",A great watch.
+s324,Movie,Title 324,Quentin Tarantino,India,12/28/2014,2013,G,77 min,"Stand-Up Comedy, Romantic Movies",A great watch.
+s325,Movie,Title 325,Steven Spielberg,United Kingdom,01/10/2014,2013,R,85 min,"Crime TV Shows, Music & Musicals",A great watch.
+s326,Movie,Title 326,Alfonso Cuarón,United Kingdom,09/26/2014,2012,PG-13,91 min,"Horror Movies, Anime",A great watch.
+s327,TV Show,Title 327,Jordan Peele,India,01/11/2014,2011,TV-MA,3 Season(s),"Music & Musicals, Comedy, Sci-Fi & Fantasy",A great watch.
+s328,Movie,Title 328,David Fincher,United Kingdom,06/02/2014,2011,TV-14,179 min,"Children & Family, Anime",A great watch.
+s329,TV Show,Title 329,Jordan Peele,United States,10/22/2014,2014,TV-MA,2 Season(s),Music & Musicals,A great watch.
+s330,Movie,Title 330,Christopher Nolan,United States,08/12/2014,2011,TV-PG,89 min,Drama,A great watch.
+s331,TV Show,Title 331,Martin Scorsese,Mexico,04/14/2014,2012,TV-14,3 Season(s),Horror Movies,A great watch.
+s332,Movie,Title 332,Greta Gerwig,France,09/02/2014,2011,PG-13,78 min,Action & Adventure,A great watch.
+s333,TV Show,Title 333,Ava DuVernay,Mexico,08/01/2014,2012,PG-13,2 Season(s),"Comedy, Anime",A great watch.
+s334,Movie,Title 334,Jordan Peele,Canada,08/25/2014,2013,TV-MA,163 min,"Horror Movies, Crime TV Shows",A great watch.
+s335,TV Show,Title 335,Steven Spielberg,South Korea,09/12/2014,2014,PG,3 Season(s),Action & Adventure,A great watch.
+s336,TV Show,Title 336,Steven Spielberg,United Kingdom,09/08/2014,2011,R,4 Season(s),Action & Adventure,A great watch.
+s337,Movie,Title 337,Alfonso Cuarón,Germany,04/28/2014,2011,NR,159 min,Music & Musicals,A great watch.
+s338,Movie,Title 338,David Fincher,Mexico,11/27/2014,2011,TV-MA,79 min,"Comedy, Anime, Documentary",A great watch.
+s339,Movie,Title 339,Bong Joon-ho,Japan,05/28/2014,2012,TV-14,172 min,Thrillers,A great watch.
+s340,TV Show,Title 340,Martin Scorsese,United Kingdom,04/05/2014,2014,TV-14,2 Season(s),Comedy,A great watch.
+s341,TV Show,Title 341,Ava DuVernay,Germany,06/25/2014,2013,TV-MA,4 Season(s),"Comedy, Anime",A great watch.
+s342,Movie,Title 342,Alfonso Cuarón,United Kingdom,11/10/2014,2014,TV-MA,97 min,Documentary,A great watch.
+s343,Movie,Title 343,Christopher Nolan,United States,01/22/2014,2012,NR,103 min,"Romantic Movies, Anime",A great watch.
+s344,TV Show,Title 344,Martin Scorsese,United States,02/15/2014,2014,TV-MA,2 Season(s),"Stand-Up Comedy, Anime, Action & Adventure",A great watch.
+s345,Movie,Title 345,David Fincher,France,07/12/2014,2014,TV-G,144 min,Action & Adventure,A great watch.
+s346,Movie,Title 346,Christopher Nolan,India,04/21/2014,2011,TV-G,173 min,Comedy,A great watch.
+s347,TV Show,Title 347,Bong Joon-ho,South Korea,08/02/2014,2013,TV-14,5 Season(s),Drama,A great watch.
+s348,TV Show,Title 348,Greta Gerwig,United Kingdom,04/06/2014,2012,TV-MA,3 Season(s),"Romantic Movies, Documentary, Horror Movies",A great watch.
+s349,Movie,Title 349,Ava DuVernay,South Korea,09/16/2014,2014,TV-MA,81 min,"Thrillers, Children & Family, Romantic Movies",A great watch.
+s350,Movie,Title 350,Alfonso Cuarón,Germany,04/21/2014,2014,TV-PG,118 min,"Music & Musicals, Sci-Fi & Fantasy, Anime",A great watch.
+s351,TV Show,Title 351,Christopher Nolan,United States,09/11/2014,2011,TV-14,3 Season(s),"Music & Musicals, Crime TV Shows",A great watch.
+s352,Movie,Title 352,Alfonso Cuarón,Mexico,05/02/2014,2011,TV-Y7,137 min,Music & Musicals,A great watch.
+s353,Movie,Title 353,Steven Spielberg,Canada,11/08/2014,2012,TV-PG,138 min,Action & Adventure,A great watch.
+s354,TV Show,Title 354,Alfonso Cuarón,Japan,03/06/2014,2013,TV-G,5 Season(s),"Music & Musicals, Sports Movies",A great watch.
+s355,Movie,Title 355,Greta Gerwig,Spain,10/05/2014,2013,TV-14,177 min,"Stand-Up Comedy, Horror Movies, Crime TV Shows",A great watch.
+s356,TV Show,Title 356,Jordan Peele,Germany,01/08/2014,2013,TV-MA,1 Season(s),Comedy,A great watch.
+s357,Movie,Title 357,Steven Spielberg,United Kingdom,12/06/2014,2012,TV-PG,77 min,Horror Movies,A great watch.
+s358,Movie,Title 358,Alfonso Cuarón,South Korea,09/28/2014,2012,TV-PG,79 min,Sports Movies,A great watch.
+s359,TV Show,Title 359,Greta Gerwig,Japan,03/24/2014,2011,TV-MA,6 Season(s),"Horror Movies, Documentary",A great watch.
+s360,TV Show,Title 360,Ava DuVernay,France,10/27/2014,2013,TV-MA,4 Season(s),International Movies,A great watch.
+s361,Movie,Title 361,Alfonso Cuarón,Mexico,10/02/2014,2013,TV-MA,147 min,"Crime TV Shows, Romantic Movies, Sci-Fi & Fantasy",A great watch.
+s362,Movie,Title 362,Alfonso Cuarón,United Kingdom,12/03/2014,2013,TV-PG,114 min,"Documentary, Horror Movies",A great watch.
+s363,Movie,Title 363,Quentin Tarantino,Canada,06/15/2014,2014,R,103 min,"International Movies, Music & Musicals, Stand-Up Comedy",A great watch.
+s364,TV Show,Title 364,Greta Gerwig,South Korea,12/01/2014,2014,NR,4 Season(s),"Sci-Fi & Fantasy, Comedy",A great watch.
+s365,TV Show,Title 365,Greta Gerwig,Mexico,06/18/2014,2011,R,1 Season(s),"Music & Musicals, Romantic Movies",A great watch.
+s366,Movie,Title 366,Steven Spielberg,Japan,02/26/2014,2014,TV-MA,107 min,Children & Family,A great watch.
+s367,Movie,Title 367,Martin Scorsese,Spain,03/13/2014,2013,G,163 min,Horror Movies,A great watch.
+s368,Movie,Title 368,Unknown,United Kingdom,08/23/2014,2014,TV-PG,125 min,"Crime TV Shows, Music & Musicals",A great watch.
+s369,TV Show,Title 369,Bong Joon-ho,Spain,02/11/2014,2013,R,2 Season(s),Drama,A great watch.
+s370,TV Show,Title 370,Jordan Peele,Germany,02/02/2014,2011,TV-MA,5 Season(s),"Thrillers, Music & Musicals, Action & Adventure",A great watch.
+s371,TV Show,Title 371,Martin Scorsese,United States,02/10/2014,2011,TV-MA,2 Season(s),Romantic Movies,A great watch.
+s372,TV Show,Title 372,Greta Gerwig,France,02/10/2014,2011,TV-MA,4 Season(s),Children & Family,A great watch.
+s373,TV Show,Title 373,Steven Spielberg,France,07/12/2014,2013,TV-14,4 Season(s),Horror Movies,A great watch.
+s374,TV Show,Title 374,Unknown,India,05/19/2014,2014,TV-MA,2 Season(s),Sports Movies,A great watch.
+s375,TV Show,Title 375,Jordan Peele,South Korea,04/18/2014,2014,NR,4 Season(s),"Romantic Movies, Sci-Fi & Fantasy, Crime TV Shows",A great watch.
+s376,TV Show,Title 376,Steven Spielberg,Spain,05/03/2014,2011,TV-PG,6 Season(s),"Music & Musicals, Action & Adventure, Children & Family",A great watch.
+s377,Movie,Title 377,Quentin Tarantino,United Kingdom,08/06/2014,2013,TV-MA,97 min,Sci-Fi & Fantasy,A great watch.
+s378,Movie,Title 378,Martin Scorsese,India,03/27/2014,2012,TV-14,110 min,"Romantic Movies, Action & Adventure, International Movies",A great watch.
+s379,TV Show,Title 379,Bong Joon-ho,United Kingdom,01/26/2015,2012,TV-MA,1 Season(s),"Anime, Children & Family",A great watch.
+s380,Movie,Title 380,Alfonso Cuarón,South Korea,02/26/2015,2013,TV-MA,138 min,Crime TV Shows,A great watch.
+s381,TV Show,Title 381,David Fincher,Mexico,03/09/2015,2012,R,2 Season(s),"Crime TV Shows, Children & Family, Drama",A great watch.
+s382,TV Show,Title 382,Greta Gerwig,France,06/23/2015,2014,TV-G,1 Season(s),Romantic Movies,A great watch.
+s383,Movie,Title 383,Greta Gerwig,India,05/10/2015,2013,NR,177 min,"Sports Movies, Sci-Fi & Fantasy",A great watch.
+s384,Movie,Title 384,Bong Joon-ho,Mexico,12/15/2015,2013,R,104 min,Thrillers,A great watch.
+s385,Movie,Title 385,Jordan Peele,Japan,07/24/2015,2012,PG,167 min,"Action & Adventure, Sports Movies",A great watch.
+s386,Movie,Title 386,Jordan Peele,Mexico,12/17/2015,2012,TV-MA,87 min,Thrillers,A great watch.
+s387,Movie,Title 387,Steven Spielberg,Japan,01/08/2015,2015,R,128 min,Sports Movies,A great watch.
+s388,TV Show,Title 388,Steven Spielberg,Canada,09/13/2015,2015,TV-14,6 Season(s),"Sports Movies, Children & Family",A great watch.
+s389,TV Show,Title 389,Christopher Nolan,France,08/19/2015,2013,PG-13,3 Season(s),Sports Movies,A great watch.
+s390,Movie,Title 390,Quentin Tarantino,Canada,01/06/2015,2014,R,179 min,"Drama, Romantic Movies",A great watch.
+s391,TV Show,Title 391,Unknown,United Kingdom,11/01/2015,2012,TV-PG,2 Season(s),"Romantic Movies, Anime, Drama",A great watch.
+s392,Movie,Title 392,Unknown,France,10/26/2015,2013,TV-14,161 min,Thrillers,A great watch.
+s393,TV Show,Title 393,Jordan Peele,Mexico,04/15/2015,2013,TV-14,6 Season(s),"Children & Family, Thrillers",A great watch.
+s394,Movie,Title 394,Unknown,Mexico,11/27/2015,2013,TV-PG,141 min,Anime,A great watch.
+s395,TV Show,Title 395,Ava DuVernay,France,06/09/2015,2013,TV-MA,3 Season(s),"Comedy, Children & Family, Music & Musicals",A great watch.
+s396,Movie,Title 396,Christopher Nolan,United States,10/13/2015,2013,R,157 min,Sci-Fi & Fantasy,A great watch.
+s397,TV Show,Title 397,David Fincher,Canada,07/13/2015,2015,TV-14,5 Season(s),"Music & Musicals, Romantic Movies",A great watch.
+s398,Movie,Title 398,Ava DuVernay,United Kingdom,08/22/2015,2013,PG,134 min,"Anime, International Movies, Sci-Fi & Fantasy",A great watch.
+s399,Movie,Title 399,Jordan Peele,United Kingdom,03/24/2015,2013,G,162 min,"Comedy, Children & Family",A great watch.
+s400,TV Show,Title 400,Alfonso Cuarón,Japan,04/24/2015,2013,TV-MA,4 Season(s),"Comedy, Action & Adventure, Horror Movies",A great watch.
+s401,TV Show,Title 401,Quentin Tarantino,Spain,08/02/2015,2015,TV-MA,4 Season(s),"Sports Movies, Comedy",A great watch.
+s402,TV Show,Title 402,Bong Joon-ho,Mexico,03/05/2015,2014,TV-G,3 Season(s),"Thrillers, Romantic Movies, Drama",A great watch.
+s403,TV Show,Title 403,Alfonso Cuarón,United Kingdom,12/06/2015,2015,TV-14,4 Season(s),Horror Movies,A great watch.
+s404,Movie,Title 404,Christopher Nolan,Germany,05/07/2015,2014,PG-13,143 min,Children & Family,A great watch.
+s405,Movie,Title 405,Bong Joon-ho,Germany,07/21/2015,2012,TV-14,121 min,Crime TV Shows,A great watch.
+s406,Movie,Title 406,Unknown,United States,01/11/2015,2014,TV-PG,72 min,"Action & Adventure, Stand-Up Comedy, Horror Movies",A great watch.
+s407,Movie,Title 407,Bong Joon-ho,Spain,06/10/2015,2014,TV-PG,83 min,Stand-Up Comedy,A great watch.
+s408,Movie,Title 408,Jordan Peele,Mexico,01/10/2015,2013,TV-PG,128 min,Sports Movies,A great watch.
+s409,TV Show,Title 409,Bong Joon-ho,United States,06/25/2015,2014,TV-MA,2 Season(s),"Documentary, Horror Movies, Children & Family",A great watch.
+s410,Movie,Title 410,Alfonso Cuarón,United States,01/19/2015,2014,TV-14,85 min,Stand-Up Comedy,A great watch.
+s411,TV Show,Title 411,Steven Spielberg,United States,01/22/2015,2015,R,6 Season(s),"Crime TV Shows, Drama, Music & Musicals",A great watch.
+s412,TV Show,Title 412,Christopher Nolan,Canada,09/09/2015,2012,R,6 Season(s),"Romantic Movies, Comedy",A great watch.
+s413,Movie,Title 413,David Fincher,United Kingdom,02/22/2015,2013,TV-14,149 min,"Romantic Movies, International Movies",A great watch.
+s414,Movie,Title 414,Quentin Tarantino,Mexico,05/04/2015,2015,TV-MA,133 min,"Stand-Up Comedy, Crime TV Shows, Comedy",A great watch.
+s415,TV Show,Title 415,Jordan Peele,Germany,07/10/2015,2014,TV-G,1 Season(s),"Action & Adventure, Horror Movies, Stand-Up Comedy",A great watch.
+s416,TV Show,Title 416,David Fincher,Germany,01/22/2015,2015,TV-MA,1 Season(s),"Action & Adventure, Drama",A great watch.
+s417,Movie,Title 417,Ava DuVernay,France,02/09/2015,2014,TV-14,128 min,"Comedy, Stand-Up Comedy, Sports Movies",A great watch.
+s418,Movie,Title 418,Unknown,Japan,01/28/2015,2013,TV-14,116 min,Sports Movies,A great watch.
+s419,Movie,Title 419,Unknown,United Kingdom,01/01/2015,2014,TV-14,154 min,Sports Movies,A great watch.
+s420,TV Show,Title 420,Martin Scorsese,South Korea,06/27/2015,2013,TV-14,2 Season(s),"Thrillers, Stand-Up Comedy, Comedy",A great watch.
+s421,TV Show,Title 421,Unknown,United Kingdom,12/28/2015,2012,TV-MA,4 Season(s),"Sports Movies, Romantic Movies",A great watch.
+s422,Movie,Title 422,David Fincher,Germany,07/19/2015,2012,TV-MA,172 min,Comedy,A great watch.
+s423,TV Show,Title 423,Greta Gerwig,India,11/27/2015,2014,TV-G,4 Season(s),"Crime TV Shows, Drama",A great watch.
+s424,TV Show,Title 424,Unknown,Spain,05/21/2015,2013,PG-13,1 Season(s),Comedy,A great watch.
+s425,Movie,Title 425,Unknown,Canada,09/23/2015,2015,TV-14,125 min,"Sports Movies, Horror Movies, Anime",A great watch.
+s426,TV Show,Title 426,Unknown,United Kingdom,09/20/2015,2015,TV-14,1 Season(s),Sports Movies,A great watch.
+s427,TV Show,Title 427,Quentin Tarantino,Japan,02/25/2015,2012,NR,3 Season(s),"Sports Movies, Documentary",A great watch.
+s428,Movie,Title 428,Greta Gerwig,Germany,07/13/2015,2014,PG-13,80 min,"Action & Adventure, Anime, International Movies",A great watch.
+s429,TV Show,Title 429,Greta Gerwig,United States,08/15/2015,2013,TV-MA,1 Season(s),Sports Movies,A great watch.
+s430,TV Show,Title 430,David Fincher,France,09/01/2015,2015,TV-G,5 Season(s),Anime,A great watch.
+s431,Movie,Title 431,Quentin Tarantino,Germany,06/27/2015,2015,TV-14,174 min,"International Movies, Children & Family, Horror Movies",A great watch.
+s432,TV Show,Title 432,Quentin Tarantino,United States,08/04/2015,2015,TV-14,6 Season(s),"International Movies, Horror Movies, Stand-Up Comedy",A great watch.
+s433,TV Show,Title 433,Christopher Nolan,South Korea,02/02/2015,2014,TV-MA,4 Season(s),"Anime, Horror Movies, Stand-Up Comedy",A great watch.
+s434,Movie,Title 434,Quentin Tarantino,Japan,07/07/2015,2012,TV-MA,175 min,Comedy,A great watch.
+s435,TV Show,Title 435,Greta Gerwig,Mexico,11/27/2015,2015,NR,4 Season(s),Music & Musicals,A great watch.
+s436,Movie,Title 436,David Fincher,Germany,12/02/2015,2012,G,177 min,"Drama, Anime",A great watch.
+s437,Movie,Title 437,David Fincher,Mexico,03/04/2015,2012,TV-G,154 min,"Crime TV Shows, Documentary, Stand-Up Comedy",A great watch.
+s438,TV Show,Title 438,Ava DuVernay,Germany,04/09/2015,2012,PG-13,3 Season(s),"Crime TV Shows, Stand-Up Comedy",A great watch.
+s439,Movie,Title 439,Jordan Peele,Japan,12/17/2015,2013,R,177 min,"Crime TV Shows, Stand-Up Comedy",A great watch.
+s440,Movie,Title 440,Alfonso Cuarón,United Kingdom,10/23/2015,2013,TV-Y7,157 min,Action & Adventure,A great watch.
+s441,Movie,Title 441,Alfonso Cuarón,Spain,06/23/2015,2015,TV-14,167 min,"Anime, Stand-Up Comedy, International Movies",A great watch.
+s442,TV Show,Title 442,Jordan Peele,India,05/28/2015,2012,TV-MA,1 Season(s),"Stand-Up Comedy, Sports Movies, Anime",A great watch.
+s443,Movie,Title 443,Christopher Nolan,France,01/07/2015,2013,R,166 min,International Movies,A great watch.
+s444,Movie,Title 444,Greta Gerwig,India,05/07/2015,2015,TV-PG,115 min,Stand-Up Comedy,A great watch.
+s445,Movie,Title 445,Unknown,United States,04/17/2015,2013,G,158 min,"International Movies, Anime, Romantic Movies",A great watch.
+s446,TV Show,Title 446,Ava DuVernay,Canada,06/18/2015,2015,TV-PG,1 Season(s),"Sci-Fi & Fantasy, International Movies",A great watch.
+s447,TV Show,Title 447,Jordan Peele,Mexico,11/23/2015,2013,TV-MA,5 Season(s),Music & Musicals,A great watch.
+s448,Movie,Title 448,Jordan Peele,India,11/03/2015,2014,TV-14,92 min,"Children & Family, Documentary",A great watch.
+s449,TV Show,Title 449,Alfonso Cuarón,Germany,03/06/2015,2013,R,1 Season(s),"Anime, Thrillers",A great watch.
+s450,Movie,Title 450,Unknown,Mexico,06/20/2015,2015,PG,169 min,Documentary,A great watch.
+s451,TV Show,Title 451,Alfonso Cuarón,Spain,09/12/2015,2015,TV-MA,6 Season(s),"Sci-Fi & Fantasy, Crime TV Shows",A great watch.
+s452,Movie,Title 452,Alfonso Cuarón,Canada,03/14/2015,2012,TV-G,81 min,"Comedy, Sci-Fi & Fantasy, Anime",A great watch.
+s453,TV Show,Title 453,Unknown,United States,04/25/2015,2012,TV-MA,5 Season(s),"Horror Movies, Thrillers",A great watch.
+s454,TV Show,Title 454,Unknown,Japan,10/20/2015,2014,TV-14,1 Season(s),"Action & Adventure, International Movies",A great watch.
+s455,Movie,Title 455,Alfonso Cuarón,Spain,12/10/2015,2015,PG-13,136 min,"Thrillers, Anime",A great watch.
+s456,TV Show,Title 456,Martin Scorsese,India,11/07/2015,2013,TV-MA,5 Season(s),"Drama, Thrillers",A great watch.
+s457,Movie,Title 457,Unknown,South Korea,11/25/2015,2014,PG,180 min,"Comedy, Action & Adventure, International Movies",A great watch.
+s458,Movie,Title 458,Unknown,United Kingdom,07/21/2015,2015,TV-MA,165 min,"Sports Movies, Stand-Up Comedy, Music & Musicals",A great watch.
+s459,TV Show,Title 459,Jordan Peele,India,02/02/2015,2014,TV-PG,3 Season(s),Comedy,A great watch.
+s460,Movie,Title 460,Alfonso Cuarón,United States,08/21/2015,2012,TV-14,125 min,"Romantic Movies, Music & Musicals",A great watch.
+s461,Movie,Title 461,Martin Scorsese,Japan,10/03/2015,2015,G,159 min,"Drama, International Movies, Stand-Up Comedy",A great watch.
+s462,Movie,Title 462,Greta Gerwig,South Korea,05/20/2015,2015,TV-14,106 min,"Sci-Fi & Fantasy, International Movies",A great watch.
+s463,Movie,Title 463,Jordan Peele,France,04/05/2015,2012,NR,171 min,"Documentary, Anime",A great watch.
+s464,Movie,Title 464,Jordan Peele,Spain,12/21/2015,2013,TV-MA,71 min,"International Movies, Sci-Fi & Fantasy",A great watch.
+s465,Movie,Title 465,Quentin Tarantino,Japan,10/13/2015,2015,TV-MA,109 min,Crime TV Shows,A great watch.
+s466,Movie,Title 466,Martin Scorsese,United Kingdom,04/20/2015,2013,R,94 min,Documentary,A great watch.
+s467,Movie,Title 467,Martin Scorsese,Canada,02/10/2015,2015,R,102 min,"Children & Family, International Movies, Anime",A great watch.
+s468,TV Show,Title 468,Ava DuVernay,Mexico,11/21/2015,2014,TV-MA,1 Season(s),"Horror Movies, Documentary",A great watch.
+s469,TV Show,Title 469,David Fincher,United Kingdom,10/22/2016,2014,TV-PG,6 Season(s),"Children & Family, Horror Movies",A great watch.
+s470,TV Show,Title 470,Unknown,South Korea,01/11/2016,2015,TV-MA,2 Season(s),"Romantic Movies, Documentary",A great watch.
+s471,TV Show,Title 471,Greta Gerwig,Japan,12/11/2016,2013,PG-13,4 Season(s),International Movies,A great watch.
+s472,TV Show,Title 472,Jordan Peele,Canada,10/03/2016,2014,TV-MA,2 Season(s),"Comedy, Documentary, International Movies",A great watch.
+s473,Movie,Title 473,David Fincher,Canada,11/01/2016,2013,TV-G,168 min,"Comedy, Drama, Anime",A great watch.
+s474,TV Show,Title 474,Bong Joon-ho,Canada,11/25/2016,2015,TV-G,3 Season(s),"Music & Musicals, Anime, Children & Family",A great watch.
+s475,TV Show,Title 475,Alfonso Cuarón,Spain,09/17/2016,2016,TV-MA,4 Season(s),Children & Family,A great watch.
+s476,Movie,Title 476,Christopher Nolan,Mexico,09/05/2016,2013,G,90 min,"International Movies, Documentary, Sci-Fi & Fantasy",A great watch.
+s477,Movie,Title 477,Martin Scorsese,France,01/08/2016,2013,TV-14,99 min,"Stand-Up Comedy, Children & Family, Horror Movies",A great watch.
+s478,Movie,Title 478,Steven Spielberg,United States,06/13/2016,2013,TV-Y7,128 min,"Action & Adventure, Anime, Sci-Fi & Fantasy",A great watch.
+s479,TV Show,Title 479,Ava DuVernay,Mexico,09/21/2016,2014,TV-PG,6 Season(s),Stand-Up Comedy,A great watch.
+s480,Movie,Title 480,Ava DuVernay,South Korea,06/19/2016,2016,NR,136 min,"International Movies, Romantic Movies",A great watch.
+s481,Movie,Title 481,Steven Spielberg,Spain,08/26/2016,2013,TV-G,147 min,"Romantic Movies, Horror Movies, Sports Movies",A great watch.
+s482,TV Show,Title 482,Christopher Nolan,United Kingdom,02/17/2016,2014,TV-MA,2 Season(s),Action & Adventure,A great watch.
+s483,Movie,Title 483,Unknown,Germany,06/24/2016,2016,TV-14,131 min,"Action & Adventure, Romantic Movies, Sci-Fi & Fantasy",A great watch.
+s484,Movie,Title 484,David Fincher,United Kingdom,04/02/2016,2015,TV-MA,143 min,"Sports Movies, Romantic Movies, Drama",A great watch.
+s485,Movie,Title 485,David Fincher,United States,05/06/2016,2013,PG,146 min,"Documentary, Drama, Music & Musicals",A great watch.
+s486,TV Show,Title 486,Christopher Nolan,Canada,08/20/2016,2013,PG,4 Season(s),Action & Adventure,A great watch.
+s487,Movie,Title 487,Unknown,Japan,10/22/2016,2014,G,91 min,"Sports Movies, Sci-Fi & Fantasy, Documentary",A great watch.
+s488,Movie,Title 488,Quentin Tarantino,Spain,07/05/2016,2016,PG,72 min,Romantic Movies,A great watch.
+s489,TV Show,Title 489,David Fincher,United States,02/06/2016,2013,PG,5 Season(s),Crime TV Shows,A great watch.
+s490,Movie,Title 490,Unknown,South Korea,11/05/2016,2016,TV-PG,169 min,Children & Family,A great watch.
+s491,TV Show,Title 491,Bong Joon-ho,Japan,09/14/2016,2015,TV-PG,4 Season(s),Stand-Up Comedy,A great watch.
+s492,Movie,Title 492,Martin Scorsese,France,08/25/2016,2015,TV-PG,179 min,"Documentary, Thrillers",A great watch.
+s493,TV Show,Title 493,Jordan Peele,India,12/24/2016,2016,TV-14,5 Season(s),"Action & Adventure, Drama",A great watch.
+s494,TV Show,Title 494,Christopher Nolan,South Korea,06/14/2016,2014,R,1 Season(s),"Action & Adventure, Stand-Up Comedy, Sci-Fi & Fantasy",A great watch.
+s495,TV Show,Title 495,Ava DuVernay,South Korea,07/19/2016,2014,PG-13,5 Season(s),"Sports Movies, Anime",A great watch.
+s496,TV Show,Title 496,Ava DuVernay,Mexico,03/12/2016,2013,TV-14,3 Season(s),"Sci-Fi & Fantasy, Anime, Children & Family",A great watch.
+s497,TV Show,Title 497,Christopher Nolan,India,02/24/2016,2015,TV-MA,4 Season(s),"Documentary, Sports Movies, International Movies",A great watch.
+s498,TV Show,Title 498,Bong Joon-ho,United States,10/23/2016,2016,PG-13,2 Season(s),"Sci-Fi & Fantasy, Anime",A great watch.
+s499,Movie,Title 499,Quentin Tarantino,Japan,07/03/2016,2016,TV-MA,103 min,"Music & Musicals, Crime TV Shows",A great watch.
+s500,Movie,Title 500,David Fincher,United States,11/17/2016,2014,G,161 min,"Romantic Movies, Music & Musicals, Crime TV Shows",A great watch.
+s501,Movie,Title 501,Steven Spielberg,Mexico,04/28/2016,2014,TV-14,94 min,"Children & Family, Music & Musicals, Drama",A great watch.
+s502,Movie,Title 502,Martin Scorsese,France,06/08/2016,2016,PG-13,90 min,"Documentary, International Movies, Drama",A great watch.
+s503,TV Show,Title 503,Martin Scorsese,India,04/17/2016,2016,TV-PG,6 Season(s),"Romantic Movies, Music & Musicals, Crime TV Shows",A great watch.
+s504,TV Show,Title 504,Bong Joon-ho,Mexico,04/20/2016,2015,TV-MA,4 Season(s),"Sports Movies, Thrillers",A great watch.
+s505,Movie,Title 505,Martin Scorsese,Spain,09/03/2016,2014,NR,113 min,"Anime, Comedy",A great watch.
+s506,TV Show,Title 506,Greta Gerwig,Germany,08/25/2016,2015,TV-G,3 Season(s),"Children & Family, Romantic Movies, Crime TV Shows",A great watch.
+s507,Movie,Title 507,Quentin Tarantino,Japan,02/13/2016,2015,TV-14,156 min,"Comedy, Thrillers",A great watch.
+s508,TV Show,Title 508,Bong Joon-ho,Japan,05/08/2016,2014,TV-MA,1 Season(s),"Anime, Drama, Stand-Up Comedy",A great watch.
+s509,Movie,Title 509,Unknown,Canada,04/19/2016,2014,TV-14,93 min,"Horror Movies, Music & Musicals",A great watch.
+s510,Movie,Title 510,Quentin Tarantino,Canada,04/28/2016,2014,PG,96 min,Stand-Up Comedy,A great watch.
+s511,TV Show,Title 511,Unknown,Germany,02/04/2016,2016,TV-PG,6 Season(s),Sci-Fi & Fantasy,A great watch.
+s512,Movie,Title 512,Christopher Nolan,Spain,06/16/2016,2014,TV-MA,132 min,"Horror Movies, Crime TV Shows",A great watch.
+s513,Movie,Title 513,Alfonso Cuarón,South Korea,07/16/2016,2016,PG,134 min,"Documentary, Drama, Anime",A great watch.
+s514,Movie,Title 514,Steven Spielberg,United States,09/15/2016,2014,R,158 min,"Comedy, Stand-Up Comedy",A great watch.
+s515,TV Show,Title 515,Jordan Peele,France,10/28/2016,2014,TV-MA,2 Season(s),"Comedy, Horror Movies, Sports Movies",A great watch.
+s516,TV Show,Title 516,Alfonso Cuarón,Japan,08/14/2016,2015,PG,4 Season(s),"Horror Movies, Music & Musicals, Documentary",A great watch.
+s517,TV Show,Title 517,Ava DuVernay,Canada,03/19/2016,2015,TV-PG,1 Season(s),"Documentary, Crime TV Shows",A great watch.
+s518,TV Show,Title 518,Christopher Nolan,South Korea,12/05/2016,2013,TV-14,1 Season(s),Documentary,A great watch.
+s519,TV Show,Title 519,Martin Scorsese,United Kingdom,09/28/2016,2016,TV-MA,4 Season(s),"Thrillers, Music & Musicals",A great watch.
+s520,TV Show,Title 520,Alfonso Cuarón,Japan,02/15/2016,2014,TV-PG,3 Season(s),"Sports Movies, International Movies",A great watch.
+s521,TV Show,Title 521,David Fincher,Spain,02/12/2016,2015,TV-MA,5 Season(s),"Drama, Romantic Movies",A great watch.
+s522,TV Show,Title 522,Bong Joon-ho,Mexico,09/16/2016,2013,TV-MA,1 Season(s),"Horror Movies, International Movies",A great watch.
+s523,Movie,Title 523,Martin Scorsese,India,06/14/2016,2013,TV-MA,178 min,International Movies,A great watch.
+s524,Movie,Title 524,Unknown,South Korea,05/23/2016,2014,TV-MA,147 min,"Horror Movies, International Movies",A great watch.
+s525,TV Show,Title 525,Christopher Nolan,United States,09/15/2016,2013,TV-MA,2 Season(s),"Stand-Up Comedy, Crime TV Shows",A great watch.
+s526,Movie,Title 526,Bong Joon-ho,India,12/03/2016,2015,TV-MA,91 min,"Thrillers, Stand-Up Comedy, Sports Movies",A great watch.
+s527,TV Show,Title 527,Ava DuVernay,Mexico,07/17/2016,2016,TV-MA,1 Season(s),"Drama, Music & Musicals, Sci-Fi & Fantasy",A great watch.
+s528,TV Show,Title 528,Christopher Nolan,United Kingdom,12/10/2016,2013,TV-PG,6 Season(s),"Action & Adventure, Music & Musicals",A great watch.
+s529,Movie,Title 529,Greta Gerwig,Germany,11/12/2016,2014,NR,180 min,Drama,A great watch.
+s530,TV Show,Title 530,Unknown,Mexico,09/06/2016,2013,TV-14,6 Season(s),"Children & Family, Documentary, Stand-Up Comedy",A great watch.
+s531,TV Show,Title 531,Ava DuVernay,Japan,04/26/2016,2016,TV-14,4 Season(s),"Children & Family, Anime",A great watch.
+s532,Movie,Title 532,Ava DuVernay,Germany,09/27/2016,2015,TV-PG,114 min,"Drama, Music & Musicals",A great watch.
+s533,TV Show,Title 533,Quentin Tarantino,United States,07/26/2017,2015,TV-PG,5 Season(s),"Drama, Sci-Fi & Fantasy",A great watch.
+s534,Movie,Title 534,Unknown,South Korea,07/13/2017,2016,PG,90 min,"Music & Musicals, Anime",A great watch.
+s535,Movie,Title 535,Unknown,Spain,11/08/2017,2015,PG-13,106 min,"Comedy, Romantic Movies",A great watch.
+s536,TV Show,Title 536,Martin Scorsese,Germany,02/06/2017,2016,TV-PG,3 Season(s),Sports Movies,A great watch.
+s537,TV Show,Title 537,Jordan Peele,United States,06/01/2017,2016,TV-MA,1 Season(s),"Crime TV Shows, Children & Family, Action & Adventure",A great watch.
+s538,Movie,Title 538,Martin Scorsese,United Kingdom,12/15/2017,2017,TV-MA,99 min,"Thrillers, Documentary",A great watch.
+s539,Movie,Title 539,Steven Spielberg,Japan,08/12/2017,2014,TV-MA,159 min,"Romantic Movies, Thrillers",A great watch.
+s540,Movie,Title 540,Quentin Tarantino,France,07/03/2017,2014,PG-13,93 min,Thrillers,A great watch.
+s541,Movie,Title 541,Greta Gerwig,Canada,12/08/2017,2014,R,168 min,Sci-Fi & Fantasy,A great watch.
+s542,Movie,Title 542,Unknown,Canada,12/25/2017,2017,TV-14,136 min,Children & Family,A great watch.
+s543,TV Show,Title 543,Greta Gerwig,France,12/02/2017,2017,TV-MA,3 Season(s),"Documentary, International Movies",A great watch.
+s544,Movie,Title 544,Christopher Nolan,France,11/14/2017,2015,TV-PG,71 min,"Action & Adventure, Comedy, Music & Musicals",A great watch.
+s545,TV Show,Title 545,David Fincher,United Kingdom,01/19/2017,2014,TV-14,6 Season(s),Drama,A great watch.
+s546,Movie,Title 546,Unknown,United States,08/03/2017,2015,TV-MA,167 min,Documentary,A great watch.
+s547,Movie,Title 547,Jordan Peele,Japan,03/16/2017,2016,PG-13,110 min,"Anime, Sci-Fi & Fantasy, Comedy",A great watch.
+s548,TV Show,Title 548,Steven Spielberg,Germany,07/12/2017,2016,R,3 Season(s),"Action & Adventure, Drama, Stand-Up Comedy",A great watch.
+s549,TV Show,Title 549,Greta Gerwig,France,10/06/2017,2015,PG,3 Season(s),"Stand-Up Comedy, Children & Family, Action & Adventure",A great watch.
+s550,Movie,Title 550,Ava DuVernay,Spain,03/15/2017,2015,TV-14,174 min,Anime,A great watch.
+s551,Movie,Title 551,David Fincher,Canada,03/01/2017,2015,TV-14,169 min,"Anime, Romantic Movies, Stand-Up Comedy",A great watch.
+s552,Movie,Title 552,Jordan Peele,United Kingdom,04/17/2017,2014,TV-PG,168 min,"Anime, Sports Movies, Romantic Movies",A great watch.
+s553,TV Show,Title 553,Christopher Nolan,United Kingdom,02/04/2017,2017,PG,1 Season(s),"International Movies, Horror Movies",A great watch.
+s554,Movie,Title 554,Unknown,South Korea,04/04/2017,2017,R,143 min,Children & Family,A great watch.
+s555,TV Show,Title 555,Quentin Tarantino,Germany,04/20/2017,2017,G,1 Season(s),Horror Movies,A great watch.
+s556,Movie,Title 556,Alfonso Cuarón,United States,01/12/2017,2014,PG,175 min,"Sci-Fi & Fantasy, International Movies",A great watch.
+s557,TV Show,Title 557,Martin Scorsese,India,05/03/2017,2016,R,5 Season(s),"Drama, Stand-Up Comedy, Comedy",A great watch.
+s558,TV Show,Title 558,Unknown,United Kingdom,09/22/2017,2016,TV-PG,5 Season(s),Action & Adventure,A great watch.
+s559,TV Show,Title 559,Unknown,South Korea,10/12/2017,2014,TV-G,6 Season(s),"Comedy, Sci-Fi & Fantasy, International Movies",A great watch.
+s560,Movie,Title 560,Christopher Nolan,Spain,07/17/2017,2015,TV-Y7,154 min,Anime,A great watch.
+s561,TV Show,Title 561,Unknown,South Korea,09/11/2017,2015,PG,4 Season(s),"Music & Musicals, Horror Movies",A great watch.
+s562,TV Show,Title 562,Greta Gerwig,Germany,04/13/2017,2015,NR,3 Season(s),"Action & Adventure, Crime TV Shows, Anime",A great watch.
+s563,Movie,Title 563,Steven Spielberg,France,01/17/2017,2016,TV-Y7,108 min,"Drama, Thrillers, Crime TV Shows",A great watch.
+s564,Movie,Title 564,Jordan Peele,Spain,12/27/2017,2015,TV-PG,140 min,"Drama, Sci-Fi & Fantasy",A great watch.
+s565,Movie,Title 565,Ava DuVernay,Japan,08/12/2017,2016,TV-G,87 min,Drama,A great watch.
+s566,Movie,Title 566,Quentin Tarantino,India,05/03/2017,2014,R,142 min,Thrillers,A great watch.
+s567,TV Show,Title 567,Unknown,France,12/23/2017,2017,TV-MA,5 Season(s),Children & Family,A great watch.
+s568,TV Show,Title 568,Bong Joon-ho,South Korea,01/25/2017,2015,G,3 Season(s),Sci-Fi & Fantasy,A great watch.
+s569,Movie,Title 569,Unknown,South Korea,11/28/2017,2017,TV-MA,151 min,Stand-Up Comedy,A great watch.
+s570,Movie,Title 570,Steven Spielberg,South Korea,03/11/2017,2016,NR,89 min,"Anime, Crime TV Shows",A great watch.
+s571,Movie,Title 571,Christopher Nolan,Japan,05/26/2017,2014,TV-MA,88 min,Romantic Movies,A great watch.
+s572,Movie,Title 572,Christopher Nolan,United Kingdom,07/17/2017,2014,TV-14,169 min,"Romantic Movies, Thrillers, Comedy",A great watch.
+s573,Movie,Title 573,Martin Scorsese,France,10/07/2017,2016,PG-13,101 min,"Romantic Movies, International Movies",A great watch.
+s574,TV Show,Title 574,Alfonso Cuarón,Japan,02/22/2017,2014,TV-MA,4 Season(s),"Music & Musicals, Crime TV Shows, Comedy",A great watch.
+s575,TV Show,Title 575,Greta Gerwig,Mexico,05/06/2017,2015,TV-MA,5 Season(s),"International Movies, Drama, Sci-Fi & Fantasy",A great watch.
+s576,Movie,Title 576,Martin Scorsese,India,11/12/2017,2016,R,166 min,Action & Adventure,A great watch.
+s577,Movie,Title 577,Greta Gerwig,Germany,01/11/2017,2017,TV-MA,109 min,"Music & Musicals, Documentary, Thrillers",A great watch.
+s578,Movie,Title 578,Greta Gerwig,Mexico,09/17/2017,2015,R,140 min,"Anime, Action & Adventure, Sports Movies",A great watch.
+s579,Movie,Title 579,Christopher Nolan,United States,07/19/2017,2017,TV-MA,102 min,"Stand-Up Comedy, International Movies, Drama",A great watch.
+s580,TV Show,Title 580,Unknown,France,11/01/2017,2017,R,4 Season(s),Children & Family,A great watch.
+s581,TV Show,Title 581,Bong Joon-ho,Spain,05/28/2017,2014,NR,2 Season(s),Drama,A great watch.
+s582,Movie,Title 582,Quentin Tarantino,Spain,10/18/2017,2017,NR,93 min,"Children & Family, Sports Movies",A great watch.
+s583,Movie,Title 583,Bong Joon-ho,United Kingdom,09/10/2017,2015,TV-MA,132 min,Action & Adventure,A great watch.
+s584,TV Show,Title 584,Unknown,France,04/17/2017,2015,PG,1 Season(s),"International Movies, Thrillers",A great watch.
+s585,Movie,Title 585,Bong Joon-ho,Spain,06/13/2017,2016,NR,81 min,"Thrillers, Action & Adventure, Documentary",A great watch.
+s586,Movie,Title 586,Alfonso Cuarón,Germany,03/14/2017,2015,TV-PG,147 min,"Action & Adventure, Crime TV Shows",A great watch.
+s587,Movie,Title 587,Christopher Nolan,France,11/26/2017,2016,R,180 min,"Documentary, Crime TV Shows, Anime",A great watch.
+s588,Movie,Title 588,Martin Scorsese,Spain,03/21/2017,2016,TV-PG,110 min,"Music & Musicals, Sci-Fi & Fantasy",A great watch.
+s589,Movie,Title 589,Alfonso Cuarón,South Korea,03/24/2017,2017,NR,167 min,Horror Movies,A great watch.
+s590,TV Show,Title 590,Quentin Tarantino,India,11/24/2017,2015,TV-MA,2 Season(s),"Stand-Up Comedy, Sports Movies",A great watch.
+s591,Movie,Title 591,Quentin Tarantino,Canada,10/20/2017,2016,R,146 min,"Crime TV Shows, Thrillers, Music & Musicals",A great watch.
+s592,TV Show,Title 592,Unknown,Japan,08/05/2017,2014,TV-MA,6 Season(s),Stand-Up Comedy,A great watch.
+s593,TV Show,Title 593,Bong Joon-ho,United States,03/07/2017,2016,G,1 Season(s),"Children & Family, Documentary",A great watch.
+s594,TV Show,Title 594,Christopher Nolan,Germany,11/07/2017,2016,PG,1 Season(s),Stand-Up Comedy,A great watch.
+s595,TV Show,Title 595,David Fincher,South Korea,04/14/2017,2014,R,1 Season(s),"Horror Movies, Sports Movies, Children & Family",A great watch.
+s596,TV Show,Title 596,Martin Scorsese,Germany,09/17/2017,2017,TV-14,5 Season(s),"Stand-Up Comedy, Crime TV Shows, Sports Movies",A great watch.
+s597,Movie,Title 597,Bong Joon-ho,Spain,09/13/2017,2017,PG-13,141 min,Anime,A great watch.
+s598,Movie,Title 598,Ava DuVernay,Germany,08/13/2017,2015,TV-MA,169 min,Thrillers,A great watch.
+s599,TV Show,Title 599,Greta Gerwig,India,09/05/2017,2014,R,6 Season(s),"Music & Musicals, Drama, Stand-Up Comedy",A great watch.
+s600,Movie,Title 600,Bong Joon-ho,Japan,10/23/2017,2016,TV-14,120 min,Sci-Fi & Fantasy,A great watch.
+s601,Movie,Title 601,Alfonso Cuarón,United Kingdom,04/15/2017,2017,R,102 min,"Crime TV Shows, Stand-Up Comedy",A great watch.
+s602,Movie,Title 602,Jordan Peele,South Korea,12/15/2017,2015,R,80 min,Comedy,A great watch.
+s603,Movie,Title 603,David Fincher,United Kingdom,01/25/2017,2016,TV-MA,112 min,"Anime, Romantic Movies",A great watch.
+s604,Movie,Title 604,Ava DuVernay,Germany,12/02/2017,2014,TV-MA,109 min,Sci-Fi & Fantasy,A great watch.
+s605,Movie,Title 605,Ava DuVernay,United States,03/07/2017,2017,TV-14,149 min,Music & Musicals,A great watch.
+s606,TV Show,Title 606,Unknown,Germany,08/08/2017,2016,TV-14,5 Season(s),"Sci-Fi & Fantasy, Drama, Crime TV Shows",A great watch.
+s607,TV Show,Title 607,Ava DuVernay,Mexico,10/01/2017,2016,TV-PG,5 Season(s),Crime TV Shows,A great watch.
+s608,Movie,Title 608,Christopher Nolan,United States,03/02/2017,2015,R,74 min,Documentary,A great watch.
+s609,TV Show,Title 609,Christopher Nolan,France,01/04/2017,2014,TV-PG,2 Season(s),"Music & Musicals, Comedy",A great watch.
+s610,Movie,Title 610,Ava DuVernay,Japan,06/02/2017,2017,TV-14,168 min,"Stand-Up Comedy, Crime TV Shows",A great watch.
+s611,TV Show,Title 611,Greta Gerwig,United Kingdom,07/27/2017,2017,TV-MA,3 Season(s),Sci-Fi & Fantasy,A great watch.
+s612,TV Show,Title 612,Steven Spielberg,India,09/07/2017,2016,TV-PG,5 Season(s),"Anime, Romantic Movies",A great watch.
+s613,Movie,Title 613,David Fincher,Japan,10/26/2017,2015,TV-MA,124 min,"Stand-Up Comedy, Music & Musicals",A great watch.
+s614,TV Show,Title 614,Christopher Nolan,Mexico,10/16/2017,2014,TV-MA,4 Season(s),Crime TV Shows,A great watch.
+s615,TV Show,Title 615,Martin Scorsese,Canada,02/01/2017,2014,PG-13,6 Season(s),Drama,A great watch.
+s616,TV Show,Title 616,Unknown,Canada,06/18/2017,2016,R,1 Season(s),"Drama, Horror Movies",A great watch.
+s617,TV Show,Title 617,Martin Scorsese,Japan,05/17/2017,2015,TV-14,1 Season(s),Thrillers,A great watch.
+s618,Movie,Title 618,Greta Gerwig,Germany,06/27/2017,2015,PG-13,156 min,Action & Adventure,A great watch.
+s619,Movie,Title 619,Bong Joon-ho,United States,08/28/2017,2015,PG,129 min,"Documentary, International Movies",A great watch.
+s620,TV Show,Title 620,David Fincher,Japan,09/18/2017,2017,PG-13,2 Season(s),"Stand-Up Comedy, International Movies, Horror Movies",A great watch.
+s621,TV Show,Title 621,Bong Joon-ho,Spain,05/27/2017,2017,PG,3 Season(s),Documentary,A great watch.
+s622,TV Show,Title 622,Alfonso Cuarón,United States,02/28/2017,2015,TV-MA,6 Season(s),Crime TV Shows,A great watch.
+s623,Movie,Title 623,Jordan Peele,France,06/15/2017,2015,TV-MA,97 min,"Music & Musicals, Action & Adventure",A great watch.
+s624,TV Show,Title 624,Steven Spielberg,Germany,04/03/2017,2014,TV-G,5 Season(s),Sci-Fi & Fantasy,A great watch.
+s625,Movie,Title 625,Alfonso Cuarón,United Kingdom,08/24/2017,2015,PG-13,169 min,Horror Movies,A great watch.
+s626,Movie,Title 626,Jordan Peele,India,12/02/2017,2014,TV-MA,119 min,"International Movies, Documentary, Action & Adventure",A great watch.
+s627,Movie,Title 627,Jordan Peele,France,06/15/2017,2017,TV-MA,83 min,"Sports Movies, Crime TV Shows, Comedy",A great watch.
+s628,TV Show,Title 628,Jordan Peele,Japan,04/07/2017,2015,PG-13,3 Season(s),"Music & Musicals, Action & Adventure, Horror Movies",A great watch.
+s629,Movie,Title 629,Jordan Peele,Spain,05/04/2017,2017,TV-MA,149 min,"Documentary, Music & Musicals",A great watch.
+s630,TV Show,Title 630,Quentin Tarantino,United Kingdom,12/26/2017,2015,TV-MA,5 Season(s),"Horror Movies, Thrillers, Documentary",A great watch.
+s631,TV Show,Title 631,Bong Joon-ho,United States,01/16/2017,2017,TV-MA,1 Season(s),"Children & Family, Drama, Documentary",A great watch.
+s632,TV Show,Title 632,Alfonso Cuarón,France,10/19/2017,2014,TV-14,5 Season(s),Stand-Up Comedy,A great watch.
+s633,Movie,Title 633,Christopher Nolan,India,09/03/2017,2014,PG-13,142 min,"Sci-Fi & Fantasy, International Movies, Music & Musicals",A great watch.
+s634,TV Show,Title 634,Quentin Tarantino,Canada,05/22/2017,2014,TV-MA,4 Season(s),Children & Family,A great watch.
+s635,TV Show,Title 635,Greta Gerwig,Germany,12/22/2018,2016,TV-MA,3 Season(s),"Romantic Movies, Documentary",A great watch.
+s636,TV Show,Title 636,Alfonso Cuarón,Mexico,08/15/2018,2017,TV-PG,3 Season(s),Horror Movies,A great watch.
+s637,Movie,Title 637,Ava DuVernay,Spain,02/11/2018,2018,TV-14,171 min,"Sports Movies, Stand-Up Comedy",A great watch.
+s638,TV Show,Title 638,Bong Joon-ho,India,04/18/2018,2017,TV-14,4 Season(s),Crime TV Shows,A great watch.
+s639,TV Show,Title 639,Unknown,India,06/18/2018,2017,R,2 Season(s),"Crime TV Shows, Sci-Fi & Fantasy",A great watch.
+s640,TV Show,Title 640,Martin Scorsese,Germany,10/15/2018,2016,TV-MA,5 Season(s),Crime TV Shows,A great watch.
+s641,TV Show,Title 641,Greta Gerwig,United States,02/22/2018,2015,TV-MA,3 Season(s),Crime TV Shows,A great watch.
+s642,Movie,Title 642,Christopher Nolan,Germany,01/25/2018,2017,TV-PG,154 min,"Music & Musicals, Sci-Fi & Fantasy, International Movies",A great watch.
+s643,TV Show,Title 643,David Fincher,France,04/22/2018,2016,TV-G,3 Season(s),"Crime TV Shows, Children & Family, Action & Adventure",A great watch.
+s644,TV Show,Title 644,Ava DuVernay,United States,10/01/2018,2015,TV-14,2 Season(s),"Music & Musicals, Horror Movies, Comedy",A great watch.
+s645,Movie,Title 645,Ava DuVernay,United States,09/27/2018,2016,TV-MA,84 min,Stand-Up Comedy,A great watch.
+s646,TV Show,Title 646,Quentin Tarantino,United Kingdom,07/13/2018,2015,TV-14,5 Season(s),"Horror Movies, Stand-Up Comedy, Romantic Movies",A great watch.
+s647,Movie,Title 647,Christopher Nolan,United Kingdom,07/05/2018,2016,TV-MA,155 min,"Romantic Movies, Sports Movies, Horror Movies",A great watch.
+s648,Movie,Title 648,Martin Scorsese,United Kingdom,08/22/2018,2015,R,87 min,Stand-Up Comedy,A great watch.
+s649,TV Show,Title 649,Christopher Nolan,Germany,12/20/2018,2015,TV-14,5 Season(s),"Music & Musicals, Sci-Fi & Fantasy",A great watch.
+s650,TV Show,Title 650,Greta Gerwig,Canada,03/14/2018,2018,R,5 Season(s),"Horror Movies, Action & Adventure",A great watch.
+s651,TV Show,Title 651,David Fincher,Germany,10/12/2018,2018,R,1 Season(s),"Music & Musicals, Anime",A great watch.
+s652,Movie,Title 652,Jordan Peele,India,03/24/2018,2016,TV-PG,129 min,"Children & Family, Stand-Up Comedy, Comedy",A great watch.
+s653,Movie,Title 653,Unknown,Spain,11/24/2018,2018,PG-13,157 min,Children & Family,A great watch.
+s654,TV Show,Title 654,Greta Gerwig,Mexico,01/16/2018,2015,R,5 Season(s),"Drama, Horror Movies, Anime",A great watch.
+s655,TV Show,Title 655,David Fincher,France,05/06/2018,2018,R,6 Season(s),"Sci-Fi & Fantasy, Thrillers",A great watch.
+s656,TV Show,Title 656,Steven Spielberg,France,08/19/2018,2017,PG-13,5 Season(s),International Movies,A great watch.
+s657,Movie,Title 657,Ava DuVernay,France,03/17/2018,2018,TV-MA,178 min,"Children & Family, Comedy",A great watch.
+s658,TV Show,Title 658,Christopher Nolan,Mexico,01/24/2018,2018,R,5 Season(s),"Sports Movies, Thrillers",A great watch.
+s659,TV Show,Title 659,Christopher Nolan,Spain,05/26/2018,2017,PG,4 Season(s),"Sci-Fi & Fantasy, Documentary",A great watch.
+s660,TV Show,Title 660,Bong Joon-ho,South Korea,10/27/2018,2017,TV-MA,4 Season(s),Documentary,A great watch.
+s661,TV Show,Title 661,Unknown,France,10/24/2018,2016,PG-13,1 Season(s),"International Movies, Documentary, Action & Adventure",A great watch.
+s662,Movie,Title 662,Greta Gerwig,Spain,08/13/2018,2015,TV-MA,108 min,Documentary,A great watch.
+s663,TV Show,Title 663,Ava DuVernay,Germany,09/28/2018,2015,TV-14,1 Season(s),"Thrillers, Documentary",A great watch.
+s664,TV Show,Title 664,David Fincher,France,09/21/2018,2016,TV-14,4 Season(s),"International Movies, Drama, Comedy",A great watch.
+s665,TV Show,Title 665,Unknown,Canada,11/19/2018,2015,R,4 Season(s),Thrillers,A great watch.
+s666,Movie,Title 666,Steven Spielberg,India,03/11/2018,2018,TV-MA,156 min,"Horror Movies, International Movies, Stand-Up Comedy",A great watch.
+s667,Movie,Title 667,Quentin Tarantino,United States,06/08/2018,2016,TV-MA,102 min,"Comedy, International Movies, Children & Family",A great watch.
+s668,Movie,Title 668,Unknown,India,11/27/2018,2017,R,146 min,Crime TV Shows,A great watch.
+s669,Movie,Title 669,Unknown,Mexico,10/05/2018,2015,PG-13,154 min,Sports Movies,A great watch.
+s670,Movie,Title 670,Unknown,India,03/09/2018,2016,TV-PG,129 min,Stand-Up Comedy,A great watch.
+s671,TV Show,Title 671,Ava DuVernay,United States,06/09/2018,2017,TV-14,1 Season(s),"Stand-Up Comedy, International Movies",A great watch.
+s672,TV Show,Title 672,Greta Gerwig,Canada,05/06/2018,2015,TV-PG,1 Season(s),Thrillers,A great watch.
+s673,Movie,Title 673,David Fincher,India,09/25/2018,2015,TV-G,97 min,"Children & Family, Comedy, Documentary",A great watch.
+s674,TV Show,Title 674,Steven Spielberg,Germany,02/03/2018,2016,TV-MA,4 Season(s),Drama,A great watch.
+s675,Movie,Title 675,Alfonso Cuarón,South Korea,07/09/2018,2017,TV-PG,159 min,International Movies,A great watch.
+s676,TV Show,Title 676,Quentin Tarantino,United States,12/25/2018,2018,TV-14,5 Season(s),"Romantic Movies, Music & Musicals",A great watch.
+s677,TV Show,Title 677,Ava DuVernay,South Korea,09/12/2018,2016,TV-MA,6 Season(s),Crime TV Shows,A great watch.
+s678,Movie,Title 678,Ava DuVernay,Canada,06/03/2018,2015,TV-MA,167 min,"Anime, Sports Movies",A great watch.
+s679,Movie,Title 679,Unknown,Japan,05/23/2018,2015,TV-14,83 min,"International Movies, Action & Adventure",A great watch.
+s680,TV Show,Title 680,Bong Joon-ho,India,04/01/2018,2017,PG-13,4 Season(s),"Action & Adventure, Documentary, Drama",A great watch.
+s681,TV Show,Title 681,Steven Spielberg,Japan,08/01/2018,2018,PG-13,3 Season(s),"Anime, Sports Movies",A great watch.
+s682,Movie,Title 682,Jordan Peele,United Kingdom,11/22/2018,2015,PG-13,156 min,"Comedy, Action & Adventure",A great watch.
+s683,Movie,Title 683,Steven Spielberg,Germany,12/05/2018,2015,TV-G,153 min,Drama,A great watch.
+s684,Movie,Title 684,Unknown,United States,11/05/2018,2018,TV-G,92 min,Stand-Up Comedy,A great watch.
+s685,Movie,Title 685,Greta Gerwig,Mexico,10/03/2018,2018,PG-13,84 min,"Crime TV Shows, Documentary",A great watch.
+s686,Movie,Title 686,Unknown,South Korea,04/14/2018,2016,TV-14,173 min,Sci-Fi & Fantasy,A great watch.
+s687,Movie,Title 687,Christopher Nolan,Japan,04/25/2018,2018,TV-MA,145 min,"Sports Movies, Sci-Fi & Fantasy",A great watch.
+s688,TV Show,Title 688,Christopher Nolan,Germany,07/06/2018,2016,TV-MA,5 Season(s),Sci-Fi & Fantasy,A great watch.
+s689,Movie,Title 689,Christopher Nolan,United States,11/20/2018,2015,PG,169 min,Comedy,A great watch.
+s690,Movie,Title 690,Greta Gerwig,United Kingdom,03/03/2018,2016,TV-MA,123 min,Drama,A great watch.
+s691,TV Show,Title 691,Christopher Nolan,Germany,03/20/2018,2018,TV-PG,5 Season(s),"Children & Family, Romantic Movies, Action & Adventure",A great watch.
+s692,Movie,Title 692,Quentin Tarantino,Canada,06/14/2018,2018,TV-MA,141 min,"Sports Movies, Sci-Fi & Fantasy, Thrillers",A great watch.
+s693,Movie,Title 693,Unknown,Canada,09/17/2018,2017,TV-MA,129 min,"Horror Movies, Sports Movies, Sci-Fi & Fantasy",A great watch.
+s694,Movie,Title 694,Christopher Nolan,United Kingdom,03/22/2018,2015,R,133 min,Sci-Fi & Fantasy,A great watch.
+s695,Movie,Title 695,Ava DuVernay,Japan,06/10/2018,2017,TV-PG,125 min,International Movies,A great watch.
+s696,TV Show,Title 696,Steven Spielberg,Germany,12/02/2018,2017,TV-14,2 Season(s),Comedy,A great watch.
+s697,Movie,Title 697,Quentin Tarantino,Japan,08/19/2018,2016,TV-MA,123 min,Stand-Up Comedy,A great watch.
+s698,Movie,Title 698,Bong Joon-ho,Canada,04/24/2018,2015,TV-MA,95 min,"Action & Adventure, Comedy",A great watch.
+s699,TV Show,Title 699,Greta Gerwig,United Kingdom,07/05/2018,2017,TV-14,5 Season(s),Music & Musicals,A great watch.
+s700,Movie,Title 700,Alfonso Cuarón,United Kingdom,11/12/2018,2016,TV-MA,95 min,"Stand-Up Comedy, Action & Adventure",A great watch.
+s701,Movie,Title 701,Alfonso Cuarón,Canada,08/15/2018,2015,TV-G,91 min,"Documentary, Comedy",A great watch.
+s702,Movie,Title 702,Bong Joon-ho,Spain,09/28/2018,2017,TV-14,81 min,"Crime TV Shows, Documentary, Music & Musicals",A great watch.
+s703,Movie,Title 703,Quentin Tarantino,Canada,05/01/2018,2015,TV-14,164 min,"Children & Family, Sports Movies, Music & Musicals",A great watch.
+s704,Movie,Title 704,Jordan Peele,United States,07/02/2018,2018,TV-14,130 min,"Documentary, Crime TV Shows, Drama",A great watch.
+s705,TV Show,Title 705,Greta Gerwig,Canada,12/27/2018,2018,TV-MA,4 Season(s),"Sci-Fi & Fantasy, Music & Musicals",A great watch.
+s706,Movie,Title 706,Unknown,India,03/12/2018,2016,TV-MA,100 min,"Stand-Up Comedy, Romantic Movies, Action & Adventure",A great watch.
+s707,TV Show,Title 707,Greta Gerwig,United Kingdom,08/28/2018,2018,PG,4 Season(s),Stand-Up Comedy,A great watch.
+s708,TV Show,Title 708,Unknown,United States,06/21/2018,2015,PG,6 Season(s),Sci-Fi & Fantasy,A great watch.
+s709,Movie,Title 709,Bong Joon-ho,France,06/17/2018,2018,R,107 min,"Music & Musicals, Stand-Up Comedy",A great watch.
+s710,Movie,Title 710,Martin Scorsese,South Korea,12/02/2018,2016,TV-14,76 min,"Comedy, Crime TV Shows, Horror Movies",A great watch.
+s711,Movie,Title 711,Quentin Tarantino,United Kingdom,11/18/2018,2018,TV-Y7,141 min,"Horror Movies, Documentary",A great watch.
+s712,Movie,Title 712,Quentin Tarantino,Japan,12/25/2018,2017,TV-14,166 min,"Comedy, International Movies, Children & Family",A great watch.
+s713,TV Show,Title 713,Greta Gerwig,Germany,01/03/2018,2016,TV-14,3 Season(s),"International Movies, Romantic Movies, Thrillers",A great watch.
+s714,Movie,Title 714,David Fincher,Japan,11/27/2018,2016,PG-13,127 min,"Stand-Up Comedy, Anime",A great watch.
+s715,Movie,Title 715,Christopher Nolan,France,08/03/2018,2018,NR,120 min,Music & Musicals,A great watch.
+s716,Movie,Title 716,Christopher Nolan,Canada,05/04/2018,2017,TV-PG,133 min,Documentary,A great watch.
+s717,Movie,Title 717,Bong Joon-ho,Germany,09/05/2018,2015,R,114 min,"Romantic Movies, International Movies",A great watch.
+s718,Movie,Title 718,Jordan Peele,Japan,01/28/2018,2017,TV-14,176 min,"Action & Adventure, Comedy",A great watch.
+s719,TV Show,Title 719,Ava DuVernay,Mexico,08/19/2018,2015,TV-MA,4 Season(s),"International Movies, Sci-Fi & Fantasy, Horror Movies",A great watch.
+s720,TV Show,Title 720,Ava DuVernay,United States,05/08/2018,2015,TV-MA,3 Season(s),Sci-Fi & Fantasy,A great watch.
+s721,TV Show,Title 721,Christopher Nolan,United Kingdom,03/23/2018,2016,TV-MA,2 Season(s),"Documentary, Crime TV Shows",A great watch.
+s722,Movie,Title 722,Alfonso Cuarón,United Kingdom,10/05/2018,2015,TV-MA,103 min,Horror Movies,A great watch.
+s723,Movie,Title 723,Ava DuVernay,India,06/15/2018,2017,G,138 min,"Horror Movies, Music & Musicals, Documentary",A great watch.
+s724,TV Show,Title 724,Jordan Peele,Spain,08/11/2018,2017,TV-14,1 Season(s),"Sci-Fi & Fantasy, Documentary",A great watch.
+s725,TV Show,Title 725,Greta Gerwig,Japan,10/22/2018,2017,R,5 Season(s),"Music & Musicals, Thrillers",A great watch.
+s726,TV Show,Title 726,Steven Spielberg,South Korea,11/18/2018,2018,TV-PG,3 Season(s),Documentary,A great watch.
+s727,Movie,Title 727,Jordan Peele,Canada,06/02/2018,2017,PG-13,144 min,"Horror Movies, Comedy",A great watch.
+s728,TV Show,Title 728,Unknown,India,02/18/2018,2015,NR,6 Season(s),Drama,A great watch.
+s729,TV Show,Title 729,Alfonso Cuarón,South Korea,06/20/2018,2018,TV-MA,6 Season(s),Children & Family,A great watch.
+s730,TV Show,Title 730,Ava DuVernay,Germany,01/10/2018,2016,PG,3 Season(s),"Romantic Movies, Horror Movies",A great watch.
+s731,Movie,Title 731,Greta Gerwig,France,08/24/2018,2015,TV-MA,172 min,Stand-Up Comedy,A great watch.
+s732,TV Show,Title 732,Quentin Tarantino,France,10/20/2018,2018,TV-14,2 Season(s),"Music & Musicals, Romantic Movies, Documentary",A great watch.
+s733,TV Show,Title 733,Steven Spielberg,South Korea,10/25/2018,2015,TV-PG,1 Season(s),Music & Musicals,A great watch.
+s734,TV Show,Title 734,Christopher Nolan,South Korea,08/23/2018,2017,TV-MA,2 Season(s),"Documentary, Anime",A great watch.
+s735,TV Show,Title 735,Jordan Peele,Germany,05/27/2018,2016,TV-MA,4 Season(s),Sports Movies,A great watch.
+s736,Movie,Title 736,Unknown,France,05/21/2018,2015,TV-14,85 min,Thrillers,A great watch.
+s737,TV Show,Title 737,Martin Scorsese,Mexico,02/25/2018,2016,PG-13,4 Season(s),"International Movies, Action & Adventure, Drama",A great watch.
+s738,TV Show,Title 738,Martin Scorsese,Japan,11/22/2018,2015,TV-14,6 Season(s),"Romantic Movies, Sports Movies, Thrillers",A great watch.
+s739,Movie,Title 739,Christopher Nolan,Japan,01/05/2018,2016,TV-MA,129 min,"Documentary, Crime TV Shows",A great watch.
+s740,TV Show,Title 740,Jordan Peele,India,06/02/2018,2016,TV-14,3 Season(s),"Romantic Movies, International Movies",A great watch.
+s741,Movie,Title 741,Unknown,France,03/18/2018,2016,TV-MA,110 min,Crime TV Shows,A great watch.
+s742,TV Show,Title 742,Christopher Nolan,Spain,10/12/2018,2017,TV-MA,1 Season(s),Anime,A great watch.
+s743,TV Show,Title 743,Quentin Tarantino,Canada,02/07/2018,2017,PG-13,5 Season(s),"Horror Movies, Documentary",A great watch.
+s744,Movie,Title 744,Greta Gerwig,Japan,02/27/2018,2017,TV-14,72 min,"Children & Family, Comedy",A great watch.
+s745,TV Show,Title 745,Ava DuVernay,United States,08/20/2018,2016,PG-13,2 Season(s),Sports Movies,A great watch.
+s746,Movie,Title 746,Christopher Nolan,Canada,12/05/2018,2017,TV-MA,109 min,Documentary,A great watch.
+s747,Movie,Title 747,Greta Gerwig,South Korea,02/03/2018,2018,TV-MA,169 min,"Stand-Up Comedy, Sci-Fi & Fantasy",A great watch.
+s748,Movie,Title 748,Martin Scorsese,France,11/17/2018,2018,TV-MA,130 min,Sci-Fi & Fantasy,A great watch.
+s749,TV Show,Title 749,Quentin Tarantino,United Kingdom,02/20/2018,2017,R,5 Season(s),"Drama, Sci-Fi & Fantasy, Comedy",A great watch.
+s750,Movie,Title 750,Christopher Nolan,Spain,12/09/2018,2016,PG-13,115 min,Documentary,A great watch.
+s751,Movie,Title 751,Quentin Tarantino,Canada,10/25/2018,2018,NR,137 min,"Crime TV Shows, Comedy, Sports Movies",A great watch.
+s752,Movie,Title 752,David Fincher,United Kingdom,04/17/2018,2015,TV-14,116 min,"Drama, Stand-Up Comedy, Comedy",A great watch.
+s753,Movie,Title 753,Martin Scorsese,Japan,04/17/2019,2018,TV-MA,122 min,"Romantic Movies, Music & Musicals",A great watch.
+s754,Movie,Title 754,Steven Spielberg,India,06/23/2019,2017,TV-14,141 min,"Documentary, Children & Family, Sci-Fi & Fantasy",A great watch.
+s755,Movie,Title 755,Greta Gerwig,Canada,10/24/2019,2017,TV-PG,157 min,"Thrillers, Children & Family",A great watch.
+s756,TV Show,Title 756,Alfonso Cuarón,United Kingdom,02/27/2019,2016,TV-MA,6 Season(s),"Action & Adventure, Sports Movies",A great watch.
+s757,TV Show,Title 757,Christopher Nolan,South Korea,09/22/2019,2019,TV-14,1 Season(s),"Comedy, Romantic Movies, Children & Family",A great watch.
+s758,Movie,Title 758,David Fincher,South Korea,06/07/2019,2017,TV-MA,95 min,"Music & Musicals, Documentary, Comedy",A great watch.
+s759,TV Show,Title 759,Bong Joon-ho,Japan,12/25/2019,2017,TV-14,6 Season(s),"Children & Family, Thrillers, Sci-Fi & Fantasy",A great watch.
+s760,TV Show,Title 760,Martin Scorsese,France,03/25/2019,2016,TV-14,1 Season(s),"Anime, Thrillers",A great watch.
+s761,Movie,Title 761,Unknown,United States,12/02/2019,2019,NR,133 min,"Documentary, Drama, Comedy",A great watch.
+s762,TV Show,Title 762,Unknown,Spain,05/20/2019,2019,PG-13,1 Season(s),"International Movies, Horror Movies, Documentary",A great watch.
+s763,TV Show,Title 763,Ava DuVernay,Spain,11/16/2019,2016,TV-14,5 Season(s),Thrillers,A great watch.
+s764,Movie,Title 764,Bong Joon-ho,Germany,02/13/2019,2016,TV-14,110 min,Romantic Movies,A great watch.
+s765,Movie,Title 765,Christopher Nolan,Germany,11/28/2019,2017,TV-14,160 min,Anime,A great watch.
+s766,TV Show,Title 766,Jordan Peele,Spain,02/19/2019,2016,TV-PG,6 Season(s),"Romantic Movies, Children & Family, Sci-Fi & Fantasy",A great watch.
+s767,TV Show,Title 767,David Fincher,South Korea,01/13/2019,2017,TV-PG,4 Season(s),"Sports Movies, Documentary, Anime",A great watch.
+s768,TV Show,Title 768,Alfonso Cuarón,Japan,01/19/2019,2019,PG-13,2 Season(s),"Horror Movies, Drama",A great watch.
+s769,Movie,Title 769,Alfonso Cuarón,United States,07/12/2019,2017,R,122 min,"Horror Movies, Romantic Movies, Comedy",A great watch.
+s770,Movie,Title 770,Martin Scorsese,France,05/19/2019,2019,TV-MA,158 min,International Movies,A great watch.
+s771,Movie,Title 771,Bong Joon-ho,Mexico,06/02/2019,2016,TV-14,154 min,Anime,A great watch.
+s772,TV Show,Title 772,Bong Joon-ho,Mexico,08/19/2019,2019,TV-14,3 Season(s),"Drama, Stand-Up Comedy",A great watch.
+s773,Movie,Title 773,Jordan Peele,Japan,11/07/2019,2017,TV-MA,133 min,"Comedy, Stand-Up Comedy",A great watch.
+s774,TV Show,Title 774,Quentin Tarantino,France,08/21/2019,2019,TV-MA,5 Season(s),"Romantic Movies, Action & Adventure",A great watch.
+s775,TV Show,Title 775,David Fincher,India,10/24/2019,2019,TV-PG,6 Season(s),"Romantic Movies, Sci-Fi & Fantasy, Action & Adventure",A great watch.
+s776,TV Show,Title 776,Alfonso Cuarón,India,09/16/2019,2016,R,2 Season(s),Crime TV Shows,A great watch.
+s777,TV Show,Title 777,Bong Joon-ho,South Korea,11/18/2019,2017,TV-MA,2 Season(s),"Sci-Fi & Fantasy, Thrillers, Romantic Movies",A great watch.
+s778,TV Show,Title 778,Greta Gerwig,Canada,01/21/2019,2018,R,5 Season(s),"Sci-Fi & Fantasy, Anime, Documentary",A great watch.
+s779,TV Show,Title 779,Unknown,United States,09/26/2019,2016,TV-PG,5 Season(s),"Music & Musicals, International Movies",A great watch.
+s780,TV Show,Title 780,Bong Joon-ho,Japan,03/24/2019,2017,PG,4 Season(s),"Documentary, Action & Adventure",A great watch.
+s781,Movie,Title 781,Christopher Nolan,France,05/27/2019,2017,R,152 min,"Action & Adventure, Sports Movies, Romantic Movies",A great watch.
+s782,Movie,Title 782,Ava DuVernay,Germany,03/07/2019,2019,TV-14,101 min,"Action & Adventure, Comedy",A great watch.
+s783,TV Show,Title 783,Steven Spielberg,France,04/06/2019,2017,PG-13,2 Season(s),"International Movies, Drama",A great watch.
+s784,TV Show,Title 784,Steven Spielberg,India,01/24/2019,2016,TV-14,1 Season(s),"Anime, Documentary, International Movies",A great watch.
+s785,TV Show,Title 785,Christopher Nolan,Canada,07/12/2019,2019,TV-MA,4 Season(s),Music & Musicals,A great watch.
+s786,Movie,Title 786,Quentin Tarantino,Mexico,09/09/2019,2016,TV-MA,81 min,"International Movies, Sports Movies, Crime TV Shows",A great watch.
+s787,TV Show,Title 787,Quentin Tarantino,United Kingdom,12/13/2019,2018,TV-MA,4 Season(s),"Sports Movies, Crime TV Shows",A great watch.
+s788,Movie,Title 788,Jordan Peele,Japan,05/28/2019,2019,R,132 min,"Children & Family, Romantic Movies",A great watch.
+s789,Movie,Title 789,Christopher Nolan,Japan,08/22/2019,2018,TV-14,105 min,"Anime, Romantic Movies",A great watch.
+s790,TV Show,Title 790,Unknown,Canada,10/02/2019,2019,TV-MA,6 Season(s),"Drama, International Movies",A great watch.
+s791,TV Show,Title 791,Quentin Tarantino,Germany,06/26/2019,2019,TV-14,5 Season(s),"International Movies, Stand-Up Comedy",A great watch.
+s792,TV Show,Title 792,Greta Gerwig,Japan,04/10/2019,2018,PG,2 Season(s),"Thrillers, Comedy",A great watch.
+s793,TV Show,Title 793,Bong Joon-ho,Japan,02/27/2019,2016,R,4 Season(s),Thrillers,A great watch.
+s794,Movie,Title 794,Bong Joon-ho,Mexico,05/17/2019,2019,R,115 min,Stand-Up Comedy,A great watch.
+s795,TV Show,Title 795,Greta Gerwig,United Kingdom,01/21/2019,2018,TV-MA,6 Season(s),"Stand-Up Comedy, Drama",A great watch.
+s796,Movie,Title 796,Jordan Peele,United Kingdom,02/04/2019,2018,PG,101 min,"Thrillers, Horror Movies, Crime TV Shows",A great watch.
+s797,TV Show,Title 797,Unknown,Mexico,12/05/2019,2017,PG,2 Season(s),"Children & Family, Music & Musicals",A great watch.
+s798,TV Show,Title 798,Bong Joon-ho,Mexico,07/12/2019,2018,TV-MA,4 Season(s),Comedy,A great watch.
+s799,Movie,Title 799,Ava DuVernay,United Kingdom,04/03/2019,2016,TV-MA,95 min,"International Movies, Crime TV Shows, Music & Musicals",A great watch.
+s800,TV Show,Title 800,Jordan Peele,South Korea,06/06/2019,2019,PG-13,1 Season(s),"Thrillers, Documentary, Comedy",A great watch.
+s801,TV Show,Title 801,Ava DuVernay,Germany,12/07/2019,2018,TV-14,3 Season(s),"Children & Family, Comedy, Action & Adventure",A great watch.
+s802,TV Show,Title 802,Unknown,Canada,04/27/2019,2017,TV-14,6 Season(s),Crime TV Shows,A great watch.
+s803,TV Show,Title 803,Greta Gerwig,Canada,05/09/2019,2018,TV-14,5 Season(s),Drama,A great watch.
+s804,TV Show,Title 804,Bong Joon-ho,Canada,08/05/2019,2017,R,6 Season(s),Drama,A great watch.
+s805,TV Show,Title 805,Alfonso Cuarón,Canada,02/18/2019,2019,TV-14,1 Season(s),"Crime TV Shows, Thrillers, Comedy",A great watch.
+s806,Movie,Title 806,Bong Joon-ho,Japan,09/20/2020,2017,TV-MA,108 min,Thrillers,A great watch.
+s807,Movie,Title 807,Christopher Nolan,India,09/16/2020,2018,TV-14,129 min,"Documentary, Thrillers, Music & Musicals",A great watch.
+s808,TV Show,Title 808,Greta Gerwig,France,02/11/2020,2020,PG-13,2 Season(s),Thrillers,A great watch.
+s809,TV Show,Title 809,Alfonso Cuarón,South Korea,10/27/2020,2018,TV-G,5 Season(s),"Music & Musicals, Thrillers",A great watch.
+s810,TV Show,Title 810,Quentin Tarantino,United Kingdom,09/28/2020,2017,TV-MA,1 Season(s),"Children & Family, Sci-Fi & Fantasy, Documentary",A great watch.
+s811,Movie,Title 811,Martin Scorsese,Germany,05/06/2020,2017,TV-MA,125 min,Children & Family,A great watch.
+s812,TV Show,Title 812,Alfonso Cuarón,India,08/04/2020,2019,TV-MA,1 Season(s),"Anime, Children & Family, Sports Movies",A great watch.
+s813,TV Show,Title 813,Unknown,Mexico,03/24/2020,2018,TV-MA,5 Season(s),Sports Movies,A great watch.
+s814,Movie,Title 814,Greta Gerwig,India,07/03/2020,2019,TV-G,168 min,"Sci-Fi & Fantasy, Crime TV Shows, Documentary",A great watch.
+s815,Movie,Title 815,Martin Scorsese,Japan,02/13/2020,2018,TV-MA,145 min,"International Movies, Music & Musicals",A great watch.
+s816,Movie,Title 816,Ava DuVernay,Mexico,11/16/2020,2017,R,150 min,"Sports Movies, Stand-Up Comedy",A great watch.
+s817,TV Show,Title 817,David Fincher,United Kingdom,10/15/2020,2018,TV-MA,6 Season(s),International Movies,A great watch.
+s818,Movie,Title 818,David Fincher,South Korea,01/24/2020,2020,TV-MA,140 min,"Thrillers, Horror Movies, Sci-Fi & Fantasy",A great watch.
+s819,TV Show,Title 819,Christopher Nolan,South Korea,07/03/2020,2020,PG-13,2 Season(s),Action & Adventure,A great watch.
+s820,TV Show,Title 820,Ava DuVernay,Mexico,02/10/2020,2017,TV-MA,4 Season(s),"Sci-Fi & Fantasy, International Movies, Documentary",A great watch.
+s821,Movie,Title 821,Ava DuVernay,Mexico,08/15/2020,2017,TV-PG,130 min,"Anime, Action & Adventure",A great watch.
+s822,Movie,Title 822,Bong Joon-ho,India,10/06/2020,2017,TV-MA,150 min,"Sci-Fi & Fantasy, Horror Movies",A great watch.
+s823,TV Show,Title 823,Jordan Peele,Spain,11/22/2020,2019,TV-MA,4 Season(s),"International Movies, Action & Adventure",A great watch.
+s824,TV Show,Title 824,Unknown,France,08/10/2020,2019,PG,2 Season(s),"Comedy, Sci-Fi & Fantasy",A great watch.
+s825,TV Show,Title 825,Martin Scorsese,Spain,09/03/2020,2020,TV-14,5 Season(s),"Crime TV Shows, Drama",A great watch.
+s826,Movie,Title 826,Ava DuVernay,Mexico,10/27/2020,2018,TV-MA,115 min,"International Movies, Stand-Up Comedy",A great watch.
+s827,Movie,Title 827,Christopher Nolan,South Korea,11/15/2020,2019,TV-MA,170 min,Stand-Up Comedy,A great watch.
+s828,TV Show,Title 828,Ava DuVernay,Japan,12/15/2020,2017,NR,5 Season(s),"Thrillers, Horror Movies, Crime TV Shows",A great watch.
+s829,Movie,Title 829,Martin Scorsese,South Korea,02/24/2020,2018,TV-PG,156 min,Documentary,A great watch.
+s830,Movie,Title 830,Bong Joon-ho,Mexico,03/21/2020,2017,R,128 min,"Comedy, Drama",A great watch.
+s831,TV Show,Title 831,Martin Scorsese,United Kingdom,12/22/2020,2017,TV-MA,3 Season(s),"Sports Movies, Crime TV Shows, Horror Movies",A great watch.
+s832,Movie,Title 832,Steven Spielberg,Canada,01/23/2020,2019,TV-14,179 min,Sports Movies,A great watch.
+s833,Movie,Title 833,Greta Gerwig,United Kingdom,09/07/2020,2020,TV-14,108 min,"Action & Adventure, Romantic Movies, International Movies",A great watch.
+s834,Movie,Title 834,Greta Gerwig,United States,03/24/2020,2017,PG,132 min,Documentary,A great watch.
+s835,Movie,Title 835,Alfonso Cuarón,United States,10/27/2020,2017,TV-MA,76 min,Thrillers,A great watch.
+s836,TV Show,Title 836,Greta Gerwig,South Korea,12/19/2020,2018,TV-14,1 Season(s),"Sports Movies, Children & Family",A great watch.
+s837,TV Show,Title 837,David Fincher,Japan,01/17/2020,2020,TV-PG,4 Season(s),Stand-Up Comedy,A great watch.
+s838,TV Show,Title 838,Bong Joon-ho,United States,08/20/2020,2018,TV-MA,4 Season(s),"Romantic Movies, Children & Family, Comedy",A great watch.
+s839,Movie,Title 839,Unknown,Japan,04/17/2020,2019,G,145 min,"Horror Movies, Children & Family",A great watch.
+s840,TV Show,Title 840,Unknown,Japan,05/24/2020,2017,PG-13,4 Season(s),Music & Musicals,A great watch.
+s841,Movie,Title 841,Christopher Nolan,Canada,12/03/2020,2017,TV-MA,86 min,"Action & Adventure, Thrillers, Stand-Up Comedy",A great watch.
+s842,TV Show,Title 842,Quentin Tarantino,Spain,07/16/2020,2018,TV-MA,2 Season(s),Sci-Fi & Fantasy,A great watch.
+s843,Movie,Title 843,Jordan Peele,United States,06/22/2020,2019,PG-13,92 min,"Music & Musicals, Thrillers",A great watch.
+s844,TV Show,Title 844,Ava DuVernay,Japan,04/04/2020,2019,PG-13,4 Season(s),"Comedy, Crime TV Shows",A great watch.
+s845,Movie,Title 845,Steven Spielberg,Germany,09/20/2020,2020,PG-13,160 min,"Thrillers, Documentary, Stand-Up Comedy",A great watch.
+s846,Movie,Title 846,Jordan Peele,United States,10/20/2020,2020,TV-14,175 min,Sci-Fi & Fantasy,A great watch.
+s847,Movie,Title 847,Greta Gerwig,Spain,06/06/2020,2018,TV-14,160 min,"Comedy, Sports Movies, Action & Adventure",A great watch.
+s848,Movie,Title 848,Quentin Tarantino,Germany,06/11/2020,2019,NR,85 min,International Movies,A great watch.
+s849,Movie,Title 849,Christopher Nolan,India,08/11/2020,2018,TV-MA,134 min,Sports Movies,A great watch.
+s850,TV Show,Title 850,Christopher Nolan,South Korea,04/05/2020,2017,TV-14,2 Season(s),"International Movies, Music & Musicals",A great watch.
+s851,TV Show,Title 851,Christopher Nolan,United States,11/12/2020,2020,R,4 Season(s),"Sports Movies, Anime",A great watch.
+s852,Movie,Title 852,Steven Spielberg,South Korea,06/13/2020,2019,PG-13,125 min,Horror Movies,A great watch.
+s853,Movie,Title 853,Bong Joon-ho,Spain,11/17/2020,2018,PG,123 min,"Drama, International Movies, Stand-Up Comedy",A great watch.
+s854,TV Show,Title 854,Bong Joon-ho,Germany,05/17/2020,2019,R,6 Season(s),"Drama, Sports Movies",A great watch.
+s855,TV Show,Title 855,Martin Scorsese,United States,11/13/2020,2019,TV-PG,3 Season(s),"Horror Movies, Sci-Fi & Fantasy, Sports Movies",A great watch.
+s856,TV Show,Title 856,Martin Scorsese,Spain,09/18/2020,2018,TV-PG,2 Season(s),"Stand-Up Comedy, Music & Musicals, Documentary",A great watch.
+s857,TV Show,Title 857,Ava DuVernay,South Korea,09/19/2020,2018,TV-Y7,2 Season(s),"Documentary, Drama, Sports Movies",A great watch.
+s858,Movie,Title 858,Steven Spielberg,India,05/21/2020,2018,TV-14,85 min,"Drama, Sports Movies, Horror Movies",A great watch.
+s859,Movie,Title 859,Ava DuVernay,France,12/19/2020,2019,R,114 min,"Horror Movies, Action & Adventure",A great watch.
+s860,Movie,Title 860,David Fincher,Canada,04/04/2020,2018,PG,136 min,"Romantic Movies, Anime, Stand-Up Comedy",A great watch.
+s861,TV Show,Title 861,Martin Scorsese,United States,12/14/2020,2017,TV-14,1 Season(s),"Comedy, Documentary",A great watch.
+s862,Movie,Title 862,Jordan Peele,Spain,02/12/2020,2017,PG-13,145 min,"Action & Adventure, Children & Family",A great watch.
+s863,TV Show,Title 863,Bong Joon-ho,United Kingdom,08/23/2020,2017,TV-MA,6 Season(s),"Children & Family, International Movies, Romantic Movies",A great watch.
+s864,Movie,Title 864,Quentin Tarantino,Germany,03/23/2020,2020,TV-14,158 min,"Stand-Up Comedy, Children & Family",A great watch.
+s865,Movie,Title 865,David Fincher,France,07/04/2020,2020,TV-MA,117 min,"Horror Movies, Comedy, Crime TV Shows",A great watch.
+s866,Movie,Title 866,Greta Gerwig,United States,05/12/2020,2018,PG-13,107 min,Horror Movies,A great watch.
+s867,Movie,Title 867,Greta Gerwig,United States,05/07/2020,2019,TV-MA,174 min,"Romantic Movies, Drama, Thrillers",A great watch.
+s868,TV Show,Title 868,Ava DuVernay,Mexico,01/14/2020,2017,TV-14,5 Season(s),Sports Movies,A great watch.
+s869,TV Show,Title 869,Jordan Peele,Germany,12/27/2020,2019,PG-13,2 Season(s),"Children & Family, Sports Movies",A great watch.
+s870,TV Show,Title 870,Unknown,Mexico,12/11/2020,2020,TV-14,5 Season(s),Sports Movies,A great watch.
+s871,Movie,Title 871,Ava DuVernay,India,01/22/2020,2017,PG,164 min,"Horror Movies, Anime",A great watch.
+s872,Movie,Title 872,Jordan Peele,India,12/10/2020,2020,TV-MA,152 min,"International Movies, Sci-Fi & Fantasy, Sports Movies",A great watch.
+s873,Movie,Title 873,Unknown,Spain,08/17/2020,2020,TV-MA,85 min,"Anime, Action & Adventure, Sci-Fi & Fantasy",A great watch.
+s874,Movie,Title 874,Jordan Peele,Mexico,04/27/2020,2017,TV-14,80 min,"Sci-Fi & Fantasy, Action & Adventure",A great watch.
+s875,Movie,Title 875,Steven Spielberg,Spain,06/14/2020,2019,TV-14,123 min,"Sports Movies, Drama",A great watch.
+s876,TV Show,Title 876,Christopher Nolan,United Kingdom,02/18/2020,2019,TV-MA,3 Season(s),Comedy,A great watch.
+s877,Movie,Title 877,David Fincher,Japan,07/22/2020,2019,TV-MA,77 min,Thrillers,A great watch.
+s878,Movie,Title 878,Ava DuVernay,South Korea,06/05/2020,2017,G,111 min,"Romantic Movies, Comedy",A great watch.
+s879,Movie,Title 879,Jordan Peele,Spain,04/25/2020,2019,TV-14,133 min,Action & Adventure,A great watch.
+s880,Movie,Title 880,Greta Gerwig,United States,08/18/2020,2017,TV-14,78 min,"Drama, Horror Movies",A great watch.
+s881,Movie,Title 881,Jordan Peele,United Kingdom,09/19/2020,2020,TV-14,101 min,Thrillers,A great watch.
+s882,TV Show,Title 882,Alfonso Cuarón,Spain,11/17/2020,2019,TV-Y7,2 Season(s),"Comedy, Sports Movies",A great watch.
+s883,Movie,Title 883,David Fincher,France,01/01/2020,2017,R,176 min,"Romantic Movies, Anime, Children & Family",A great watch.
+s884,Movie,Title 884,Unknown,South Korea,08/09/2020,2018,TV-Y7,177 min,Drama,A great watch.
+s885,Movie,Title 885,Martin Scorsese,South Korea,01/06/2020,2020,R,108 min,"Sports Movies, Anime, Thrillers",A great watch.
+s886,Movie,Title 886,Alfonso Cuarón,France,04/20/2020,2018,NR,157 min,"Anime, Thrillers, Romantic Movies",A great watch.
+s887,TV Show,Title 887,David Fincher,Japan,06/11/2020,2019,TV-MA,4 Season(s),"Action & Adventure, International Movies",A great watch.
+s888,Movie,Title 888,Christopher Nolan,South Korea,08/01/2020,2020,TV-PG,156 min,"Music & Musicals, Drama, Crime TV Shows",A great watch.
+s889,TV Show,Title 889,Steven Spielberg,Germany,11/21/2020,2020,R,5 Season(s),"Anime, Comedy",A great watch.
+s890,TV Show,Title 890,Steven Spielberg,India,06/13/2020,2019,TV-14,6 Season(s),"Sports Movies, Crime TV Shows",A great watch.
+s891,TV Show,Title 891,Alfonso Cuarón,Canada,12/01/2021,2019,TV-MA,6 Season(s),Action & Adventure,A great watch.
+s892,TV Show,Title 892,David Fincher,Canada,06/02/2021,2019,TV-MA,4 Season(s),"Action & Adventure, Music & Musicals, Children & Family",A great watch.
+s893,TV Show,Title 893,Jordan Peele,Canada,05/19/2021,2018,R,2 Season(s),Sports Movies,A great watch.
+s894,Movie,Title 894,Ava DuVernay,Mexico,03/24/2021,2021,PG,86 min,Crime TV Shows,A great watch.
+s895,TV Show,Title 895,Jordan Peele,Germany,11/01/2021,2019,TV-MA,6 Season(s),Sports Movies,A great watch.
+s896,TV Show,Title 896,Martin Scorsese,Spain,06/14/2021,2018,TV-14,3 Season(s),"International Movies, Music & Musicals, Drama",A great watch.
+s897,TV Show,Title 897,Jordan Peele,Germany,04/02/2021,2019,TV-14,4 Season(s),"Sci-Fi & Fantasy, Drama, Stand-Up Comedy",A great watch.
+s898,TV Show,Title 898,Quentin Tarantino,South Korea,02/19/2021,2021,NR,6 Season(s),Horror Movies,A great watch.
+s899,Movie,Title 899,Unknown,India,06/10/2021,2021,TV-MA,150 min,Documentary,A great watch.
+s900,TV Show,Title 900,Martin Scorsese,Germany,11/11/2021,2019,TV-MA,2 Season(s),Crime TV Shows,A great watch.
+s901,TV Show,Title 901,David Fincher,Mexico,06/17/2021,2020,TV-14,1 Season(s),Sports Movies,A great watch.
+s902,Movie,Title 902,Alfonso Cuarón,India,02/02/2021,2021,PG-13,118 min,"Children & Family, Crime TV Shows, Comedy",A great watch.
+s903,Movie,Title 903,Martin Scorsese,United States,10/21/2021,2018,TV-PG,78 min,"Drama, Thrillers",A great watch.
+s904,TV Show,Title 904,David Fincher,Mexico,10/25/2021,2018,TV-MA,2 Season(s),"Romantic Movies, Comedy",A great watch.
+s905,TV Show,Title 905,Unknown,United States,10/20/2021,2021,TV-14,3 Season(s),"Sci-Fi & Fantasy, Romantic Movies",A great watch.
+s906,TV Show,Title 906,Quentin Tarantino,Mexico,01/20/2021,2021,TV-MA,5 Season(s),"Action & Adventure, Comedy, Sports Movies",A great watch.
+s907,TV Show,Title 907,Quentin Tarantino,United Kingdom,12/20/2021,2018,PG-13,2 Season(s),"Romantic Movies, Children & Family",A great watch.
+s908,Movie,Title 908,David Fincher,Spain,10/14/2021,2019,PG-13,109 min,Thrillers,A great watch.
+s909,Movie,Title 909,Jordan Peele,Mexico,06/10/2021,2019,R,71 min,"Thrillers, Crime TV Shows",A great watch.
+s910,Movie,Title 910,Alfonso Cuarón,Canada,09/27/2021,2021,NR,124 min,Action & Adventure,A great watch.
+s911,Movie,Title 911,Greta Gerwig,Mexico,04/22/2021,2018,R,158 min,Horror Movies,A great watch.
+s912,TV Show,Title 912,Greta Gerwig,Canada,03/04/2021,2018,TV-G,1 Season(s),"Thrillers, Romantic Movies, Horror Movies",A great watch.
+s913,Movie,Title 913,Alfonso Cuarón,South Korea,04/08/2021,2018,TV-MA,164 min,"Action & Adventure, Children & Family, Crime TV Shows",A great watch.
+s914,Movie,Title 914,Jordan Peele,India,01/03/2021,2019,TV-MA,73 min,Horror Movies,A great watch.
+s915,TV Show,Title 915,Steven Spielberg,Canada,10/25/2021,2019,TV-MA,1 Season(s),International Movies,A great watch.
+s916,Movie,Title 916,Jordan Peele,Canada,05/24/2021,2020,TV-MA,113 min,Music & Musicals,A great watch.
+s917,Movie,Title 917,Unknown,United Kingdom,05/04/2021,2021,TV-14,176 min,Sports Movies,A great watch.
+s918,Movie,Title 918,Alfonso Cuarón,United Kingdom,05/15/2021,2020,G,117 min,"Music & Musicals, Action & Adventure",A great watch.
+s919,TV Show,Title 919,Jordan Peele,South Korea,03/26/2021,2020,R,2 Season(s),"Comedy, Music & Musicals, Documentary",A great watch.
+s920,TV Show,Title 920,Ava DuVernay,United Kingdom,01/25/2021,2020,TV-14,5 Season(s),"Romantic Movies, International Movies, Action & Adventure",A great watch.
+s921,Movie,Title 921,Martin Scorsese,Germany,09/19/2021,2018,PG-13,96 min,"Sci-Fi & Fantasy, Thrillers, Documentary",A great watch.
+s922,Movie,Title 922,Jordan Peele,Germany,07/25/2021,2019,TV-MA,133 min,Anime,A great watch.
+s923,TV Show,Title 923,Bong Joon-ho,Mexico,08/16/2021,2019,R,5 Season(s),"Stand-Up Comedy, Children & Family, Music & Musicals",A great watch.
+s924,Movie,Title 924,Quentin Tarantino,France,04/15/2021,2020,TV-14,120 min,Music & Musicals,A great watch.
+s925,TV Show,Title 925,Martin Scorsese,France,05/18/2021,2021,TV-14,2 Season(s),"Documentary, Sports Movies, Horror Movies",A great watch.
+s926,TV Show,Title 926,Greta Gerwig,Germany,01/15/2021,2019,TV-14,4 Season(s),Crime TV Shows,A great watch.
+s927,TV Show,Title 927,Quentin Tarantino,France,07/01/2021,2020,R,4 Season(s),"Horror Movies, Thrillers",A great watch.
+s928,TV Show,Title 928,Quentin Tarantino,India,09/17/2021,2021,TV-MA,3 Season(s),Thrillers,A great watch.
+s929,TV Show,Title 929,Alfonso Cuarón,France,04/11/2021,2020,TV-14,6 Season(s),Anime,A great watch.
+s930,TV Show,Title 930,Ava DuVernay,France,10/05/2021,2019,PG,1 Season(s),Stand-Up Comedy,A great watch.
+s931,TV Show,Title 931,Jordan Peele,United Kingdom,11/01/2021,2018,PG,6 Season(s),"Sports Movies, Crime TV Shows",A great watch.
+s932,Movie,Title 932,Jordan Peele,Mexico,12/07/2021,2018,PG-13,99 min,Stand-Up Comedy,A great watch.
+s933,TV Show,Title 933,Bong Joon-ho,Canada,02/11/2021,2020,TV-14,4 Season(s),"Sports Movies, Children & Family, Horror Movies",A great watch.
+s934,Movie,Title 934,Unknown,Japan,03/10/2021,2021,TV-14,133 min,"Documentary, Crime TV Shows",A great watch.
+s935,TV Show,Title 935,David Fincher,United States,07/25/2021,2019,TV-PG,3 Season(s),"International Movies, Sci-Fi & Fantasy",A great watch.
+s936,Movie,Title 936,Quentin Tarantino,South Korea,06/19/2021,2018,TV-MA,118 min,Documentary,A great watch.
+s937,TV Show,Title 937,Ava DuVernay,India,02/11/2021,2018,TV-MA,6 Season(s),Children & Family,A great watch.
+s938,Movie,Title 938,Christopher Nolan,Canada,12/20/2021,2018,TV-MA,73 min,Sports Movies,A great watch.
+s939,TV Show,Title 939,Steven Spielberg,Japan,05/22/2021,2021,TV-14,4 Season(s),"Action & Adventure, Music & Musicals",A great watch.
+s940,Movie,Title 940,Jordan Peele,South Korea,07/06/2021,2021,TV-14,86 min,"Sports Movies, Romantic Movies",A great watch.
+s941,Movie,Title 941,Bong Joon-ho,Germany,04/05/2021,2020,TV-MA,109 min,"Music & Musicals, Sports Movies",A great watch.
+s942,TV Show,Title 942,Steven Spielberg,United Kingdom,11/15/2021,2019,TV-14,2 Season(s),"Action & Adventure, Anime, Stand-Up Comedy",A great watch.
+s943,TV Show,Title 943,Greta Gerwig,Mexico,06/19/2021,2018,TV-MA,4 Season(s),"Sci-Fi & Fantasy, Action & Adventure, Anime",A great watch.
+s944,Movie,Title 944,David Fincher,United Kingdom,06/23/2021,2019,TV-14,120 min,"International Movies, Children & Family",A great watch.
+s945,Movie,Title 945,David Fincher,India,07/22/2021,2020,TV-14,159 min,"Stand-Up Comedy, Romantic Movies, Children & Family",A great watch.
+s946,Movie,Title 946,Martin Scorsese,Canada,03/09/2021,2019,TV-G,155 min,Music & Musicals,A great watch.
+s947,TV Show,Title 947,Greta Gerwig,United Kingdom,02/17/2021,2019,TV-MA,4 Season(s),"Comedy, Horror Movies, Music & Musicals",A great watch.
+s948,Movie,Title 948,Alfonso Cuarón,South Korea,11/23/2021,2018,PG,118 min,"Drama, Comedy",A great watch.
+s949,TV Show,Title 949,Unknown,Germany,05/04/2021,2020,TV-14,3 Season(s),Drama,A great watch.
+s950,Movie,Title 950,Greta Gerwig,France,11/08/2021,2018,PG,87 min,Anime,A great watch.
+s951,Movie,Title 951,Jordan Peele,South Korea,02/06/2021,2019,TV-MA,85 min,Crime TV Shows,A great watch.
+s952,Movie,Title 952,Steven Spielberg,Spain,06/06/2021,2020,TV-MA,161 min,"Thrillers, Documentary, Children & Family",A great watch.
+s953,Movie,Title 953,Ava DuVernay,Germany,11/23/2021,2021,TV-MA,119 min,"Sci-Fi & Fantasy, Anime, International Movies",A great watch.
+s954,Movie,Title 954,Alfonso Cuarón,Canada,07/25/2021,2020,TV-MA,101 min,Sci-Fi & Fantasy,A great watch.
